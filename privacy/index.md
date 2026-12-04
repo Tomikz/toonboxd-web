@@ -4,11 +4,11 @@ title: Toonboxd Privacy Policy
 
 # Toonboxd Privacy Policy
 
-Last updated: November 16, 2026.
+Last updated: December 4, 2026.
 
 *Version française : [Politique de confidentialité de Toonboxd](https://toonboxd.app/confidentialite/). This English page translates the French one, which is the reference: if the two ever differ, the French version prevails.*
 
-Toonboxd is an iPhone app for tracking your reading of manhwa, manhua and webtoons. This page says what the app knows about you, where it goes, and what you can do about it; one section also covers the toonboxd.app website, and another what the law where you live may add.
+Toonboxd is an iPhone and Android app for tracking your reading of manhwa, manhua and webtoons. This page says what the app knows about you, where it goes, and what you can do about it; one section also covers the toonboxd.app website, and another what the law where you live may add.
 
 ## Who is responsible
 
@@ -24,9 +24,9 @@ Toonboxd shows no ads, does no ad tracking, and neither sells nor rents anything
 
 **An account, created without asking you anything.** On first launch, the app creates an anonymous account with a technical ID, a string of letters and numbers. No email, no name, no password. The whole app works with this account.
 
-**If you link your account to Apple.** You can link this account to your Apple Account to get your library back on another iPhone. Apple then gives us an email address: yours, or a relay address if you chose to hide it. We never ask for your name. This address is used to identify you and is shown nowhere in the app.
+**If you link your account to Apple.** On iPhone, you can link this account to your Apple Account to get your library back on another iPhone; on Android, this link does not exist. Apple then gives us an email address: yours, or a relay address if you chose to hide it. We never ask for your name. This address is used to identify you and is shown nowhere in the app.
 
-**Your library.** The series you follow, their status (Reading, On Hold, Plan to Read, Completed, Dropped), the last chapter you read, the dates you added and last changed them, the series you pin, the order of your series and lists on Continue, and the rating you give a series, with the date you set or last changed it. **And, since October 9, 2026, a day-by-day history of your reading**: how many chapters you moved forward each day, kept apart from the ones you enter when you say how far you've read and the ones you take back, and the series you completed that day. It comes from what you already do in the app, and we keep it to count your reading streak, the days in a row you read, which the title gallery shows you and which unlocks the ranks, and so we can one day show you other statistics about your reading. Only days when you moved forward by at least one chapter count toward your streak. It is private: no one but you can read it, and it does not leave our database; what can be seen is the rank you choose to wear (below). **Each day of this history is counted in your own time**: the app sends us your iPhone's time zone (for example "America/New_York"), which we keep with your profile and the app updates when it changes; days counted before the app sent it, or without it, use Paris time. This time zone is an approximate location: it names your iPhone's region, often a whole country, never where you are.
+**Your library.** The series you follow, their status (Reading, On Hold, Plan to Read, Completed, Dropped), the last chapter you read, the dates you added and last changed them, the series you pin, the order of your series and lists on Continue, and the rating you give a series, with the date you set or last changed it. **And, since October 9, 2026, a day-by-day history of your reading**: how many chapters you moved forward each day, kept apart from the ones you enter when you say how far you've read and the ones you take back, and the series you completed that day. It comes from what you already do in the app, and we keep it to count your reading streak, the days in a row you read, which the title gallery shows you and which unlocks the ranks, and so we can one day show you other statistics about your reading. Only days when you moved forward by at least one chapter count toward your streak. It is private: no one but you can read it, and it does not leave our database; what can be seen is the rank you choose to wear (below). **Each day of this history is counted in your own time**: the app sends us your phone's time zone (for example "America/New_York"), which we keep with your profile and the app updates when it changes; days counted before the app sent it, or without it, use Paris time. This time zone is an approximate location: it names your phone's region, often a whole country, never where you are.
 
 **Your pause notes.** The text you write when you put a series on hold. It is private: no one but you sees it, and it does not leave our database, not even in a notification.
 
@@ -42,7 +42,7 @@ Toonboxd shows no ads, does no ad tracking, and neither sells nor rents anything
 
 **Your top 5 card label.** Your profile shows your top 5 card, headed "My top 5 manhwa"; you can write your own instead. We keep the text you write, and nothing else: once you erase it, the card goes back to the default label and we keep nothing. It appears on your profile, which no one else sees, and on the image of your card when you share it; nowhere else, not even on the lists you share. It goes to none of the services below: usage analytics only knows that you changed it, and whether you went back to the default label.
 
-**The image of your top 5 card, when you share it.** "Share", on your card, turns it into an image you send wherever you want. It shows your username, if you have one, with its avatar circle, your card label, the covers and titles of your ranked series, the rating and last chapter read of your #1, and your total chapters read if you leave it on: a checkbox, just above "Share", removes it from the image, and your phone remembers your choice. **It is made on your phone and goes through none of our servers**: it only goes to the app you pick in the iOS share sheet, by your own action. Once sent, it's out of our hands: we can neither take it back nor know who has seen it. Usage analytics only receives the number of series on your card, whether your total was on it, and the type of app you picked (Photos, Messages, Instagram…), never the image or what it shows, nor your total itself.
+**The image of your top 5 card, when you share it.** "Share", on your card, turns it into an image you send wherever you want, on iPhone only. It shows your username, if you have one, with its avatar circle, your card label, the covers and titles of your ranked series, the rating and last chapter read of your #1, and your total chapters read if you leave it on: a checkbox, just above "Share", removes it from the image, and your phone remembers your choice. **It is made on your phone and goes through none of our servers**: it only goes to the app you pick in the iOS share sheet, by your own action. Once sent, it's out of our hands: we can neither take it back nor know who has seen it. Usage analytics only receives the number of series on your card, whether your total was on it, and the type of app you picked (Photos, Messages, Instagram…), never the image or what it shows, nor your total itself.
 
 **If you are a beta tester.** We note the date you became one. It unlocks a "Beta Tester" title that you can choose to wear, like the others; **that date itself never leaves our servers**, even when you wear the title it unlocks. It is set by hand on your account, and you cannot give it to yourself. If you delete your account, it goes with it: we keep nothing that would let us give it back, and you will have to tell us so we can set it again.
 
@@ -58,7 +58,7 @@ Toonboxd shows no ads, does no ad tracking, and neither sells nor rents anything
 
 **Your reports.** When you report that a series came back from hiatus: the series and the date, nothing else.
 
-**Your iPhone's notification token, if you accept notifications.** The app only offers them the first time you put a series on hold, with a screen that explains why before iOS asks. If you accept, we keep a token that lets us send you notifications on this iPhone, provided by Expo (see below), the type of device, and the language of the app on this iPhone, English or French, so we can write to you in that language; if you change languages, the new one is kept the next time you open the app. The token is used for two things: letting you know when a series you put on hold is back, and when a series you suggested is added. If you decline, nothing is kept. You can turn notifications off whenever you want in iOS Settings.
+**Your iPhone's notification token, if you accept notifications.** The app only offers them the first time you put a series on hold, with a screen that explains why before iOS asks. If you accept, we keep a token that lets us send you notifications on this iPhone, provided by Expo (see below), the type of device, and the language of the app on this iPhone, English or French, so we can write to you in that language; if you change languages, the new one is kept the next time you open the app. The token is used for two things: letting you know when a series you put on hold is back, and when a series you suggested is added. If you decline, nothing is kept. You can turn notifications off whenever you want in iOS Settings. On Android, the app neither asks for nor sends any notification.
 
 **What your rating becomes.** Your rating of a series goes into an anonymous community average. If you remove your rating or delete your account, it is taken out of that average.
 
@@ -70,15 +70,17 @@ Toonboxd shows no ads, does no ad tracking, and neither sells nor rents anything
 
 **Where to find your user ID.** In the app: Settings, Account section, "Your User ID". That is what we will ask you for in any request about your data.
 
-**What Toonboxd does not store.** Your precise location (the time zone of your reading history, above, is the only location we keep, and it is approximate), your contacts, your photos, your name, your payment details. The app doesn't ask for any of these permissions on your iPhone. If you choose "Save Image" when sharing your card, it is iOS that asks you to let Toonboxd add this image to your photos: add-only access, which cannot read your photo library.
+**What Toonboxd does not store.** Your precise location (the time zone of your reading history, above, is the only location we keep, and it is approximate), your contacts, your photos, your name, your payment details. The app doesn't ask for any of these permissions on your phone. On iPhone, if you choose "Save Image" when sharing your card, it is iOS that asks you to let Toonboxd add this image to your photos: add-only access, which cannot read your photo library.
 
 ## What stays on your phone
 
-On the device, the app keeps your session, your answers on the setup screens (number of series, selection, chapters), your display preferences, such as your sort preference or your choice to show your total on your card, your Share Usage Data choice, a cache of covers, a queue of usage events before they are sent, and the image of your card while you share it. All of it goes away when you delete the app.
+On the device, the app keeps your session, your answers on the setup screens (number of series, selection, chapters), your display preferences, such as your sort preference or your choice to show your total on your card, your Share Usage Data choice, a cache of covers, a queue of usage events before they are sent, and the image of your card while you share it. All of it leaves your phone when you delete the app. On Android, if your phone's backup to your Google Account is on, it may keep a copy of part of this data, your session included, and restore it when you reinstall the app.
 
 ## The services Toonboxd uses
 
-Six services receive data from your phone, and a seventh, Expo, receives data from your phone and from our servers to deliver notifications. For each one: what it is for, what it receives, where it is hosted.
+On iPhone, six services receive data from your phone, and a seventh, Expo, receives data from your phone and from our servers to deliver notifications; on Android, neither Apple nor Expo receives any. For each one: what it is for, what it receives, where it is hosted.
+
+On Android, Google also receives technical data that two of its components send on their own, and that the "Share Usage Data" switch doesn't turn off: the Google Play billing library, which the app loads to read your subscription, reports on its calls (their result and duration, along with the app version, your device model, its language, country and network type); and Firebase's notification service registers your installation (an installation ID and the app version), even though the app sends you no notifications on Android.
 
 ### Supabase: the database and accounts
 
@@ -98,20 +100,20 @@ Six services receive data from your phone, and a seventh, Expo, receives data fr
 ### Firebase Analytics (Google): the same analytics, a second destination
 
 - Role: the same use as PostHog, at Google.
-- Receives: the same actions, and **the text of your search when it finds nothing**, filed under your account ID and under an installation ID generated by Google. Your purchases also reach it through RevenueCat (see below). The Google component also collects some information about your device on its own (model, iOS version, inferred country), and we have turned off its collection of granular device and location data.
+- Receives: the same actions, and **the text of your search when it finds nothing**, filed under your account ID and under an installation ID generated by Google. Your purchases also reach it through RevenueCat (see below). The Google component also collects some information about your device on its own (model, system version, inferred country; on Android, it may also read the device's Android ID), and we have turned off its collection of granular device and location data.
 - Our settings at Google: the country of business is France; Google's data processing terms (GDPR) are accepted; data sharing with Google is limited to technical support; Google Signals is off, and ad personalization is off in all regions; data is kept for two months.
 - Hosting: possibly in the United States, under Google's data processing terms (standard contractual clauses) and the Data Privacy Framework.
 
 ### Sentry: crash reports
 
 - Role: tells us when the app crashes, and why.
-- Receives: the error and the place in the app where it happened, the device model and iOS version, and your IP address, which it stores with the report. No account ID: nothing at Sentry points to you.
+- Receives: the error and the place in the app where it happened, the device model and system version, and your IP address, which it stores with the report. No account ID: nothing at Sentry points to you.
 - Hosting: European Union.
 
 ### RevenueCat: the subscription
 
 - Role: manages the Pro subscription, the free trial and restoring purchases.
-- Receives: the purchase receipt passed on by Apple, the plan chosen, your Toonboxd account ID (the same one as for analytics, so your subscription follows you when you get your library back on another iPhone), and the Firebase installation ID.
+- Receives: the purchase receipt passed on by Apple, the plan chosen, your Toonboxd account ID (the same one as for analytics, so your subscription follows you when you get your library back on another iPhone), and the Firebase installation ID. On Android, where nothing can be bought, no receipt and no plan: RevenueCat is used there to read complimentary access.
 - Sends back to us: when your subscription changes, RevenueCat tells our servers, and our database keeps the end date of your Pro and where it comes from, a purchase and its plan, or complimentary access. The rest of that message, like the price or the country, is not kept.
 - Hosting: on AWS, in the United States, under standard contractual clauses, its data processing agreement (DPA) being part of its terms.
 
@@ -132,13 +134,13 @@ Sign in with Apple and purchases go through Apple. What Apple does with these op
 
 - Series data (titles, status, chapter count, genres, creators, ratings and votes) comes from MangaUpdates, which each series page it supplies credits. A few series pages are written by Toonboxd, and a few series MangaUpdates doesn’t list show only their title. This data is in our database, at Supabase: your phone never contacts MangaUpdates for it. Series summaries are written by Toonboxd, in English and French, with the help of AI, from the facts of each series.
 - Series covers load from the site that hosts them: the series' official platform when it publishes one (Webtoon's image servers, swebtoon-phinf.pstatic.net), otherwise, or for a few series whose cover we prefer, MangaUpdates (cdn.mangaupdates.com). As with any image on the web, that server receives your phone's IP address and the image's URL. A series without a cover shows one made by the app, which loads nothing. If a cover is yours, email contact@toonboxd.app: it's removed within 48 hours.
-- "Read on …" opens a browser inside the app, on the official platform; "Search for chapter N" opens Safari, on a Google search. What happens on those pages falls under those sites, not under Toonboxd.
+- "Read on …" opens a browser inside the app, on the official platform; "Search for chapter N" opens Safari, or your phone's browser on Android, on a Google search. What happens on those pages falls under those sites, not under Toonboxd.
 
 ## Ad tracking
 
-There is none. The app contains no ad attribution tool, does not read your iPhone's advertising identifier, and therefore never shows Apple's tracking permission prompt. This is not a setting: these tools are absent from the app.
+There is none. The app contains no ad attribution tool, does not read your phone's advertising identifier, and therefore never shows, on iPhone, Apple's tracking permission prompt. This is not a setting: these tools are absent from the app.
 
-If we ever advertise Toonboxd and want to measure where installs come from, the app will first ask your permission through Apple's tracking prompt, and this page will change.
+If we ever advertise Toonboxd and want to measure where installs come from, the app will first ask your permission, on iPhone through Apple's tracking prompt, and this page will change.
 
 ## Deleting your account
 
@@ -149,9 +151,10 @@ If we ever advertise Toonboxd and want to measure where installs come from, the 
 **What stays.**
 
 - Your title suggestions, with nothing left that links them to you: they help us build the list of series.
-- Your subscription, if you have one. It is managed in your Apple settings, and deleting your account does not cancel it.
-- The link to your Apple Account, on Apple's side. You remove it yourself: Settings, your name, Sign in with Apple, then Toonboxd. The app reminds you when you delete your account, with a link to Apple's help page.
-- At Expo, what it received to deliver your notifications. We do not know yet what it keeps.
+- On iPhone, your subscription, if you have one. It is managed in your Apple settings, and deleting your account does not cancel it.
+- On iPhone, the link to your Apple Account, on Apple's side. You remove it yourself: Settings, your name, Sign in with Apple, then Toonboxd. The app reminds you when you delete your account, with a link to Apple's help page.
+- On iPhone, at Expo, what it received to deliver your notifications. We do not know yet what it keeps.
+- On Android, at Google, the technical data that the Google Play billing library and Firebase's notification service send on their own. We do not know what it keeps.
 
 **What deleting does not do.** It does not erase what was already sent to the analytics services. PostHog and Firebase keep the events they received, filed under your ID. To erase them:
 
@@ -159,7 +162,7 @@ If we ever advertise Toonboxd and want to measure where installs come from, the 
 2. Send it to contact@toonboxd.app and ask for erasure.
 3. We ask PostHog and Firebase for erasure within the following month. Each service then handles the request at its own pace, which we do not control.
 
-Sentry has nothing that points to you, so there is nothing to erase person by person. RevenueCat files your subscription under your account ID: you can ask us to erase it the same way, with this ID, once the subscription has ended; the subscription itself stays with Apple, and you cancel it in your Apple settings.
+Sentry has nothing that points to you, so there is nothing to erase person by person. RevenueCat files your subscription, or your complimentary access on Android, under your account ID: you can ask us to erase it the same way, with this ID, once the subscription has ended; on iPhone, the subscription itself stays with Apple, and you cancel it in your Apple settings.
 
 ## On the toonboxd.app website
 
@@ -180,9 +183,9 @@ The GDPR gives you rights over your data. Here is what each one means here.
 
 To exercise a right: an email to contact@toonboxd.app with your user ID (Settings, Account section, "Your User ID"). Without it, we cannot find you: an anonymous account has nothing else. We answer within a month.
 
-**On what basis.** The account, the library and the subscription are necessary for the service you use, and "For You" is part of it. The Explore rankings fall under our legitimate interest in showing all readers what is being read, without ever showing who. Usage analytics and crash reports fall under our legitimate interest in understanding and fixing the app; you can object to usage analytics at any time, with the switch in Settings. Notifications rest on your consent, given to iOS and withdrawn in iOS Settings. A list report is handled because the law requires us to act on illegal content reported to us.
+**On what basis.** The account, the library and the subscription are necessary for the service you use, and "For You" is part of it. The Explore rankings fall under our legitimate interest in showing all readers what is being read, without ever showing who. Usage analytics and crash reports fall under our legitimate interest in understanding and fixing the app; you can object to usage analytics at any time, with the switch in Settings. Notifications rest on your consent, given to iOS and withdrawn in iOS Settings. On Android, what Google's two components send on their own falls under our legitimate interest in running the app with the Google Play tools it includes; no setting in the app turns them off, so you can only object by uninstalling it. A list report is handled because the law requires us to act on illegal content reported to us.
 
-**Outside the European Union.** Three services host data outside the EU: Google (Firebase Analytics), possibly in the United States, under its data processing terms (standard contractual clauses) and the Data Privacy Framework; RevenueCat, on AWS in the United States, under standard contractual clauses that its data processing agreement carries; Expo, outside the EU, certified under the EU-U.S. Data Privacy Framework. What Expo and Apple keep of notification messages has not been checked yet.
+**Outside the European Union.** Three services host data outside the EU: Google (Firebase Analytics), possibly in the United States, under its data processing terms (standard contractual clauses) and the Data Privacy Framework; RevenueCat, on AWS in the United States, under standard contractual clauses that its data processing agreement carries; Expo, outside the EU, certified under the EU-U.S. Data Privacy Framework. What Expo and Apple keep of notification messages has not been checked yet, nor, on Android, where Google hosts what its two components receive.
 
 ## If you live outside France
 
@@ -199,6 +202,7 @@ Toonboxd is available in most countries, in French and English; this section nam
 
 The date at the top changes, and the list below says what changed. The full history of this page is public, and every version stays readable there: since October 16, 2026 in the website's repository, which hosts it, [toonboxd-web](https://github.com/Tomikz/toonboxd-web), and before that date in the former repository, [toonboxd-legal](https://github.com/Tomikz/toonboxd-legal). The changes made before this English version existed are listed on the French version of this page.
 
+- December 4, 2026: Toonboxd is also on Android, and this page says what is different there. No link to an account, no notifications, no purchases, no sharing of your card. Google receives technical data there through two of its components, which "Share Usage Data" doesn't turn off, and Firebase Analytics may read the device's Android ID. Your phone's backup to your Google Account may keep a copy of what the app stores there. Nothing changes on iPhone.
 - November 16, 2026: the title gallery gains five ranks, unlocked by reading several days in a row, and the OG title, given to accounts created before version 1.1. Your reading history is now used to count this streak, which the app shows you; it remains private. A rank or the OG title you choose to wear shows on your shared lists, and says what it takes: days of reading in a row, or how old your account is. When the subscription offer fails to load, the app sends PostHog the step that failed, the error code and the attempt number; Firebase Analytics does not receive it, and nothing is sent if "Share Usage Data" is turned off.
 - November 16, 2026: Toonboxd is released in most countries, in French and English. The "If you live outside France" section no longer says the app is meant for readers in France and in English-speaking countries: it names the countries where we have noted what the law adds.
 - November 16, 2026: the Explore tab ranks the most added and top rated series from the additions and ratings of all readers, counted together, never shown with a name; for this, we keep the date a rating is set or changed. "For You" and the order of the "By Genre" cards are calculated from your library and your ratings, in our database, and shown only to you. Usage analytics receives the tab and the series opened in Explore, and the sort and filters of Continue and of a list, never the genre chosen. "Share Usage Data" is now a switch, and "Delete Account" is at the very bottom of Settings. This page also gives the English name of the "Report This List" link.
@@ -211,4 +215,4 @@ The date at the top changes, and the list below says what changed. The full hist
 
 ## What this page does not cover
 
-The terms of the Pro subscription, which fall under Apple's standard End User License Agreement.
+The terms of the Pro subscription, sold on iPhone only, which fall under Apple's standard End User License Agreement.

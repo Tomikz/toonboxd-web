@@ -6,7 +6,7 @@ title: Supprimer ton compte Toonboxd
 
 *English version: [Delete your Toonboxd account](https://toonboxd.app/account-deletion/).*
 
-Toonboxd est une application pour suivre ta lecture de manhwas, manhuas et webtoons, éditée par Paul Maxime Nadin, entrepreneur individuel (SIREN 991987819), France. Cette page dit comment supprimer ton compte Toonboxd, ce qui part et ce qui reste. Elle reprend la [politique de confidentialité](https://toonboxd.app/confidentialite/), qui fait foi.
+Toonboxd (« Suivi manhwa - Toonboxd » sur Google Play) est une application iPhone et Android pour suivre ta lecture de manhwas, manhuas et webtoons, éditée par Paul Maxime Nadin, entrepreneur individuel (SIREN 991987819), France. Cette page dit comment supprimer ton compte Toonboxd, ce qui part et ce qui reste. Elle reprend la [politique de confidentialité](https://toonboxd.app/confidentialite/), qui fait foi.
 
 ## Depuis l'app
 
@@ -27,9 +27,10 @@ Tout ce que Toonboxd stocke sur toi : ton compte, ta bibliothèque, ton historiq
 ## Ce qui reste
 
 - Tes suggestions de titres, sans plus rien qui les relie à toi : elles servent le catalogue.
-- Ton abonnement, s'il existe. Il se gère dans les réglages Apple, et la suppression ne le résilie pas.
-- La liaison à ton identifiant Apple, côté Apple. Tu la retires toi-même : Réglages, ton nom, Se connecter avec Apple, puis Toonboxd. L'app te le rappelle au moment de la suppression, avec la page d'aide d'Apple.
-- Chez Expo, ce qu'il a reçu pour acheminer tes notifications. Nous ne savons pas encore ce qu'il en garde.
+- Sur iPhone, ton abonnement, s'il existe. Il se gère dans les réglages Apple, et la suppression ne le résilie pas.
+- Sur iPhone, la liaison à ton identifiant Apple, côté Apple. Tu la retires toi-même : Réglages, ton nom, Se connecter avec Apple, puis Toonboxd. L'app te le rappelle au moment de la suppression, avec la page d'aide d'Apple.
+- Sur iPhone, chez Expo, ce qu'il a reçu pour acheminer tes notifications. Nous ne savons pas encore ce qu'il en garde.
+- Sur Android, chez Google, les données techniques que la bibliothèque de paiement de Google Play et le service de notifications de Firebase envoient d'eux-mêmes. Nous ne savons pas ce qu'il en garde.
 
 ## Ce que la suppression ne fait pas
 
@@ -41,7 +42,7 @@ Elle n'efface pas ce qui a déjà été envoyé aux services d'analyse. PostHog 
 
 Chez Firebase Analytics, les données sont conservées deux mois.
 
-Sentry n'a rien qui te désigne, donc rien à effacer par personne. RevenueCat range ton abonnement sous l'identifiant de ton compte : son effacement se demande de la même façon, avec cet identifiant, une fois l'abonnement terminé ; l'abonnement lui-même reste chez Apple et se résilie dans tes réglages Apple.
+Sentry n'a rien qui te désigne, donc rien à effacer par personne. RevenueCat range ton abonnement, ou sur Android ton accès offert, sous l'identifiant de ton compte : son effacement se demande de la même façon, avec cet identifiant, une fois l'abonnement terminé ; sur iPhone, l'abonnement lui-même reste chez Apple et se résilie dans tes réglages Apple.
 
 ## Combien de temps nous gardons tes données
 

@@ -6,7 +6,7 @@ title: Delete your Toonboxd account
 
 *Version française : [Supprimer ton compte Toonboxd](https://toonboxd.app/suppression-compte/).*
 
-Toonboxd is an app for tracking your reading of manhwa, manhua and webtoons, published by Paul Maxime Nadin, self-employed (French SIREN 991987819), France. This page says how to delete your Toonboxd account, what goes and what stays. It repeats the [privacy policy](https://toonboxd.app/privacy/), whose French version prevails.
+Toonboxd ("Manhwa Tracker - Toonboxd" on Google Play) is an iPhone and Android app for tracking your reading of manhwa, manhua and webtoons, published by Paul Maxime Nadin, self-employed (French SIREN 991987819), France. This page says how to delete your Toonboxd account, what goes and what stays. It repeats the [privacy policy](https://toonboxd.app/privacy/), whose French version prevails.
 
 ## From the app
 
@@ -27,9 +27,10 @@ Everything Toonboxd stores about you: your account, your library, your reading h
 ## What stays
 
 - Your title suggestions, with nothing left that links them to you: they help us build the list of series.
-- Your subscription, if you have one. It is managed in your Apple settings, and deleting your account does not cancel it.
-- The link to your Apple Account, on Apple's side. You remove it yourself: Settings, your name, Sign in with Apple, then Toonboxd. The app reminds you when you delete your account, with a link to Apple's help page.
-- At Expo, what it received to deliver your notifications. We do not know yet what it keeps.
+- On iPhone, your subscription, if you have one. It is managed in your Apple settings, and deleting your account does not cancel it.
+- On iPhone, the link to your Apple Account, on Apple's side. You remove it yourself: Settings, your name, Sign in with Apple, then Toonboxd. The app reminds you when you delete your account, with a link to Apple's help page.
+- On iPhone, at Expo, what it received to deliver your notifications. We do not know yet what it keeps.
+- On Android, at Google, the technical data that the Google Play billing library and Firebase's notification service send on their own. We do not know what it keeps.
 
 ## What deleting does not do
 
@@ -41,7 +42,7 @@ It does not erase what was already sent to the analytics services. PostHog and F
 
 At Firebase Analytics, data is kept for two months.
 
-Sentry has nothing that points to you, so there is nothing to erase person by person. RevenueCat files your subscription under your account ID: you can ask us to erase it the same way, with this ID, once the subscription has ended; the subscription itself stays with Apple, and you cancel it in your Apple settings.
+Sentry has nothing that points to you, so there is nothing to erase person by person. RevenueCat files your subscription, or your complimentary access on Android, under your account ID: you can ask us to erase it the same way, with this ID, once the subscription has ended; on iPhone, the subscription itself stays with Apple, and you cancel it in your Apple settings.
 
 ## How long we keep your data
 

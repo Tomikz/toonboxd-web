@@ -4,11 +4,11 @@ title: Politique de confidentialité de Toonboxd
 
 # Politique de confidentialité de Toonboxd
 
-Dernière mise à jour : 16 novembre 2026.
+Dernière mise à jour : 4 décembre 2026.
 
 *English version: [Toonboxd Privacy Policy](https://toonboxd.app/privacy/). Cette page existe aussi en anglais ; en cas d'écart entre les deux, la version française fait foi.*
 
-Toonboxd est une application iPhone pour suivre ta lecture de manhwas, manhuas et webtoons. Cette page dit ce que l'app sait de toi, où ça va, et ce que tu peux en faire ; une section couvre aussi le site toonboxd.app, et une autre ce que la loi de ton pays peut ajouter.
+Toonboxd est une application iPhone et Android pour suivre ta lecture de manhwas, manhuas et webtoons. Cette page dit ce que l'app sait de toi, où ça va, et ce que tu peux en faire ; une section couvre aussi le site toonboxd.app, et une autre ce que la loi de ton pays peut ajouter.
 
 ## Qui en répond
 
@@ -24,9 +24,9 @@ Toonboxd n'affiche pas de publicité, ne pratique aucun suivi publicitaire, et n
 
 **Un compte, créé sans rien te demander.** Au premier lancement, l'app crée un compte anonyme avec un identifiant technique, une suite de lettres et de chiffres. Pas d'email, pas de nom, pas de mot de passe. Toute l'app fonctionne avec ce compte.
 
-**Si tu lies ton compte à Apple.** Tu peux lier ce compte à ton identifiant Apple pour retrouver ta bibliothèque sur un autre iPhone. Apple nous transmet alors une adresse email : la tienne, ou une adresse relais si tu as choisi de la masquer. Nous ne demandons jamais ton nom. Cette adresse sert à te reconnaître et n'est affichée nulle part dans l'app.
+**Si tu lies ton compte à Apple.** Sur iPhone, tu peux lier ce compte à ton identifiant Apple pour retrouver ta bibliothèque sur un autre iPhone ; sur Android, cette liaison n'existe pas. Apple nous transmet alors une adresse email : la tienne, ou une adresse relais si tu as choisi de la masquer. Nous ne demandons jamais ton nom. Cette adresse sert à te reconnaître et n'est affichée nulle part dans l'app.
 
-**Ta bibliothèque.** Les séries que tu suis, leur statut (en cours, en pause, prévue, terminée, abandonnée), le dernier chapitre lu, les dates d'ajout et de dernière modification, les séries que tu épingles, l'ordre de tes séries et de tes listes dans Reprendre, et la note que tu donnes à une série, avec la date à laquelle tu l'as posée ou changée. **Et, depuis le 9 octobre 2026, un historique de ta lecture, jour par jour** : de combien de chapitres tu as avancé chaque jour, en mettant à part ceux que tu indiques quand tu dis où tu en es et ceux que tu retires, et les séries que tu as terminées ce jour-là. Il se déduit de ce que tu fais déjà dans l'app, et nous le gardons pour compter tes jours de lecture d'affilée, que la galerie des titres te montre et qui débloquent les rangs, et pour pouvoir te montrer un jour d'autres statistiques de ta lecture. Seuls les jours où tu as avancé d'au moins un chapitre comptent pour ta série. Il est privé : personne d'autre que toi ne peut le lire, et il ne quitte pas notre base ; ce qui peut se voir, c'est le rang que tu choisis de porter (plus bas). **Chaque jour de cet historique se compte à ton heure** : l'app nous envoie le fuseau horaire de ton iPhone (par exemple « Europe/Paris »), que nous gardons avec ton profil et qu'elle met à jour quand il change ; les jours comptés avant qu'elle l'envoie, ou sans lui, le sont à l'heure de Paris. Ce fuseau est une localisation approximative : il dit la région de ton iPhone, souvent un pays entier, jamais l'endroit où tu es.
+**Ta bibliothèque.** Les séries que tu suis, leur statut (en cours, en pause, prévue, terminée, abandonnée), le dernier chapitre lu, les dates d'ajout et de dernière modification, les séries que tu épingles, l'ordre de tes séries et de tes listes dans Reprendre, et la note que tu donnes à une série, avec la date à laquelle tu l'as posée ou changée. **Et, depuis le 9 octobre 2026, un historique de ta lecture, jour par jour** : de combien de chapitres tu as avancé chaque jour, en mettant à part ceux que tu indiques quand tu dis où tu en es et ceux que tu retires, et les séries que tu as terminées ce jour-là. Il se déduit de ce que tu fais déjà dans l'app, et nous le gardons pour compter tes jours de lecture d'affilée, que la galerie des titres te montre et qui débloquent les rangs, et pour pouvoir te montrer un jour d'autres statistiques de ta lecture. Seuls les jours où tu as avancé d'au moins un chapitre comptent pour ta série. Il est privé : personne d'autre que toi ne peut le lire, et il ne quitte pas notre base ; ce qui peut se voir, c'est le rang que tu choisis de porter (plus bas). **Chaque jour de cet historique se compte à ton heure** : l'app nous envoie le fuseau horaire de ton téléphone (par exemple « Europe/Paris »), que nous gardons avec ton profil et qu'elle met à jour quand il change ; les jours comptés avant qu'elle l'envoie, ou sans lui, le sont à l'heure de Paris. Ce fuseau est une localisation approximative : il dit la région de ton téléphone, souvent un pays entier, jamais l'endroit où tu es.
 
 **Tes mémos de reprise.** Le texte que tu écris quand tu mets une série en pause. Il est privé : personne d'autre que toi ne le voit, et il ne quitte pas notre base, pas même dans une notification.
 
@@ -42,7 +42,7 @@ Toonboxd n'affiche pas de publicité, ne pratique aucun suivi publicitaire, et n
 
 **Le libellé de ta carte du top 5.** Ton profil montre la carte de ton top 5, avec en tête « Mon top 5 manhwa » ; tu peux écrire le tien à la place. Nous gardons le texte que tu écris, et rien d'autre : effacé, la carte reprend le libellé de départ, et nous ne gardons plus rien. Il apparaît sur ton profil, que personne d'autre ne voit, et sur l'image de ta carte quand tu la partages ; nulle part ailleurs, pas même sur les listes que tu partages. Il ne part vers aucun des services ci-dessous : l'analyse d'usage sait seulement que tu l'as changé, et si tu es revenu au libellé de départ.
 
-**L'image de ta carte du top 5, quand tu la partages.** « Partager », sur ta carte, en fait une image que tu envoies où tu veux. Elle montre ton pseudo et sa pastille si tu en as un, le libellé de ta carte, les couvertures et les titres de tes séries classées, la note et le dernier chapitre lu de ton numéro 1, et ton total de chapitres lus si tu le laisses : une case, juste au-dessus de « Partager », le retire de l'image, et ton téléphone se souvient de ton choix. **Elle est fabriquée sur ton téléphone et ne passe par aucun de nos serveurs** : elle part seulement vers l'app que tu choisis dans la feuille de partage d'iOS, par ton geste. Une fois envoyée, elle appartient à l'endroit où tu l'as publiée : nous ne pouvons ni la reprendre ni savoir qui l'a vue. L'analyse d'usage reçoit seulement le nombre de séries sur ta carte, si ton total y figurait, et le type d'app choisie (Photos, Messages, Instagram…), jamais l'image ni ce qu'elle montre, ni ton total lui-même.
+**L'image de ta carte du top 5, quand tu la partages.** « Partager », sur ta carte, en fait une image que tu envoies où tu veux, sur iPhone seulement. Elle montre ton pseudo et sa pastille si tu en as un, le libellé de ta carte, les couvertures et les titres de tes séries classées, la note et le dernier chapitre lu de ton numéro 1, et ton total de chapitres lus si tu le laisses : une case, juste au-dessus de « Partager », le retire de l'image, et ton téléphone se souvient de ton choix. **Elle est fabriquée sur ton téléphone et ne passe par aucun de nos serveurs** : elle part seulement vers l'app que tu choisis dans la feuille de partage d'iOS, par ton geste. Une fois envoyée, elle appartient à l'endroit où tu l'as publiée : nous ne pouvons ni la reprendre ni savoir qui l'a vue. L'analyse d'usage reçoit seulement le nombre de séries sur ta carte, si ton total y figurait, et le type d'app choisie (Photos, Messages, Instagram…), jamais l'image ni ce qu'elle montre, ni ton total lui-même.
 
 **Si tu fais partie des bêta-testeurs.** Nous notons la date à laquelle tu l'es devenu. Elle débloque un titre « Bêta-testeur » que tu peux choisir de porter, comme les autres ; **cette date, elle, ne sort jamais de nos serveurs**, même quand tu portes le titre qu'elle débloque. Elle est posée à la main sur ton compte et tu ne peux pas te l'attribuer toi-même. Si tu supprimes ton compte, elle part avec lui : nous ne gardons rien qui permette de te la rendre, et il faudra nous le dire pour que nous la reposions.
 
@@ -58,7 +58,7 @@ Toonboxd n'affiche pas de publicité, ne pratique aucun suivi publicitaire, et n
 
 **Tes signalements.** Quand tu signales qu'une série en pause a repris : la série et la date, rien d'autre.
 
-**Le jeton de notification de ton iPhone, si tu acceptes les notifications.** L'app ne te les propose qu'au moment où tu mets une série en pause pour la première fois, avec un écran qui explique pourquoi avant la question d'iOS. Si tu acceptes, nous gardons un jeton qui permet de t'écrire sur cet iPhone, fourni par Expo (plus bas), le type d'appareil, et la langue de l'app sur cet iPhone, français ou anglais, pour t'écrire dans cette langue ; si tu changes de langue, la nouvelle est gardée la prochaine fois que tu ouvres l'app. Le jeton sert à deux choses : te prévenir quand une série que tu as mise en pause reprend, et quand une série que tu as suggérée est ajoutée. Si tu refuses, rien n'est gardé. Tu coupes les notifications quand tu veux dans les réglages iOS.
+**Le jeton de notification de ton iPhone, si tu acceptes les notifications.** L'app ne te les propose qu'au moment où tu mets une série en pause pour la première fois, avec un écran qui explique pourquoi avant la question d'iOS. Si tu acceptes, nous gardons un jeton qui permet de t'écrire sur cet iPhone, fourni par Expo (plus bas), le type d'appareil, et la langue de l'app sur cet iPhone, français ou anglais, pour t'écrire dans cette langue ; si tu changes de langue, la nouvelle est gardée la prochaine fois que tu ouvres l'app. Le jeton sert à deux choses : te prévenir quand une série que tu as mise en pause reprend, et quand une série que tu as suggérée est ajoutée. Si tu refuses, rien n'est gardé. Tu coupes les notifications quand tu veux dans les réglages iOS. Sur Android, l'app ne demande ni n'envoie aucune notification.
 
 **Ce que ta note devient.** Ta note sur une série entre dans une moyenne communautaire anonyme. Si tu retires ta note ou si tu supprimes ton compte, elle en est retirée.
 
@@ -70,15 +70,17 @@ Toonboxd n'affiche pas de publicité, ne pratique aucun suivi publicitaire, et n
 
 **Où trouver ton identifiant.** Dans l'app : Réglages, section Compte, « Ton identifiant ». C'est ce que nous te demanderons pour toute demande sur tes données.
 
-**Ce que Toonboxd ne stocke pas.** Ta position précise (le fuseau horaire de ton historique, plus haut, est la seule localisation que nous gardions, et elle est approximative), tes contacts, tes photos, ton nom, tes moyens de paiement. L'app ne demande aucune de ces autorisations à ton iPhone. Si tu choisis « Enregistrer l'image » en partageant ta carte, c'est iOS qui te demande de laisser Toonboxd ajouter cette image à tes photos : un accès en ajout seul, qui ne permet pas de lire ta photothèque.
+**Ce que Toonboxd ne stocke pas.** Ta position précise (le fuseau horaire de ton historique, plus haut, est la seule localisation que nous gardions, et elle est approximative), tes contacts, tes photos, ton nom, tes moyens de paiement. L'app ne demande aucune de ces autorisations à ton téléphone. Sur iPhone, si tu choisis « Enregistrer l'image » en partageant ta carte, c'est iOS qui te demande de laisser Toonboxd ajouter cette image à tes photos : un accès en ajout seul, qui ne permet pas de lire ta photothèque.
 
 ## Ce qui reste sur ton téléphone
 
-Sur l'appareil, l'app garde ta session, tes réponses aux premiers écrans (nombre de séries, sélection, chapitres), tes préférences d'affichage, comme ta préférence de tri ou ton choix d'afficher ton total sur ta carte, ton choix sur les statistiques d'usage, un cache des couvertures, une file d'attente des événements d'usage avant leur envoi, et l'image de ta carte le temps de la partager. Tout part avec la désinstallation.
+Sur l'appareil, l'app garde ta session, tes réponses aux premiers écrans (nombre de séries, sélection, chapitres), tes préférences d'affichage, comme ta préférence de tri ou ton choix d'afficher ton total sur ta carte, ton choix sur les statistiques d'usage, un cache des couvertures, une file d'attente des événements d'usage avant leur envoi, et l'image de ta carte le temps de la partager. Tout part de ton téléphone avec la désinstallation. Sur Android, si la sauvegarde de ton téléphone vers ton compte Google est activée, elle peut garder une copie d'une partie de ces données, ta session comprise, et la rendre à une réinstallation.
 
 ## Les services que Toonboxd utilise
 
-Six services reçoivent des données depuis ton téléphone, et un septième, Expo, en reçoit depuis ton téléphone et depuis nos serveurs pour acheminer les notifications. Pour chacun : à quoi il sert, ce qu'il reçoit, où c'est hébergé.
+Sur iPhone, six services reçoivent des données depuis ton téléphone, et un septième, Expo, en reçoit depuis ton téléphone et depuis nos serveurs pour acheminer les notifications ; sur Android, ni Apple ni Expo n'en reçoivent. Pour chacun : à quoi il sert, ce qu'il reçoit, où c'est hébergé.
+
+Sur Android, Google reçoit aussi des données techniques que deux de ses composants envoient d'eux-mêmes, et que l'interrupteur « Statistiques d'usage » ne coupe pas : la bibliothèque de paiement de Google Play, que l'app charge pour lire ton abonnement, rend compte de ses appels (leur résultat et leur durée, avec la version de l'app, le modèle de ton appareil, sa langue, son pays et son type de réseau) ; et le service de notifications de Firebase inscrit ton installation (un identifiant d'installation et la version de l'app), même si l'app ne t'envoie aucune notification sur Android.
 
 ### Supabase : la base de données et les comptes
 
@@ -98,7 +100,7 @@ Six services reçoivent des données depuis ton téléphone, et un septième, Ex
 ### Firebase Analytics (Google) : la même analyse, seconde destination
 
 - Rôle : le même usage que PostHog, chez Google.
-- Reçoit : les mêmes actions, et **le texte de ta recherche quand elle ne donne aucun résultat**, rangés sous ton identifiant de compte et sous un identifiant d'installation généré par Google. Tes achats y arrivent aussi par RevenueCat (voir plus bas). Le composant Google collecte aussi de lui-même des informations sur ton appareil (modèle, système, pays déduit), et nous en avons désactivé la collecte des données précises d'appareil et de position.
+- Reçoit : les mêmes actions, et **le texte de ta recherche quand elle ne donne aucun résultat**, rangés sous ton identifiant de compte et sous un identifiant d'installation généré par Google. Tes achats y arrivent aussi par RevenueCat (voir plus bas). Le composant Google collecte aussi de lui-même des informations sur ton appareil (modèle, système, pays déduit ; sur Android, il peut aussi lire l'identifiant Android de l'appareil), et nous en avons désactivé la collecte des données précises d'appareil et de position.
 - Nos réglages chez Google : le pays d'activité est la France ; les conditions de traitement des données de Google (RGPD) sont acceptées ; le partage de nos données avec Google est réduit à l'assistance technique ; Google Signals est désactivé, et la personnalisation des annonces l'est dans toutes les régions ; les données sont conservées deux mois.
 - Hébergement : possiblement aux États-Unis, sous les conditions de traitement des données de Google (des clauses contractuelles types) et le Data Privacy Framework.
 
@@ -111,7 +113,7 @@ Six services reçoivent des données depuis ton téléphone, et un septième, Ex
 ### RevenueCat : l'abonnement
 
 - Rôle : gère l'abonnement Pro, l'essai gratuit et la restauration des achats.
-- Reçoit : le reçu d'achat transmis par Apple, la formule choisie, l'identifiant de ton compte Toonboxd (le même que pour l'analyse, pour que ton abonnement te suive quand tu retrouves ta bibliothèque sur un autre iPhone), et l'identifiant d'installation Firebase.
+- Reçoit : le reçu d'achat transmis par Apple, la formule choisie, l'identifiant de ton compte Toonboxd (le même que pour l'analyse, pour que ton abonnement te suive quand tu retrouves ta bibliothèque sur un autre iPhone), et l'identifiant d'installation Firebase. Sur Android, où rien ne s'achète, ni reçu ni formule : RevenueCat y sert à lire un accès offert.
 - Nous renvoie : quand ton abonnement change, RevenueCat le dit à nos serveurs, et notre base garde la date de fin de ton Pro et d'où il vient, un achat et sa formule, ou un accès offert. Le reste de ce message, comme le prix ou le pays, n'est pas gardé.
 - Hébergement : chez AWS, aux États-Unis, sous des clauses contractuelles types, son contrat de traitement des données (DPA) faisant partie de ses conditions.
 
@@ -132,13 +134,13 @@ Connexion avec Apple et l'achat passent par Apple. Ce qu'Apple fait de ces opér
 
 - Les données des séries (titres, statut, nombre de chapitres, genres, auteurs, notes et votes) viennent de MangaUpdates, que chaque fiche concernée crédite. Quelques fiches sont écrites par Toonboxd, et quelques séries que MangaUpdates ne connaît pas ne montrent que leur titre. Ces données sont dans notre base, chez Supabase : ton téléphone ne contacte jamais MangaUpdates pour elles. Les résumés des séries sont écrits par Toonboxd, en français et en anglais, avec l'aide d'une intelligence artificielle, à partir des faits de chaque série.
 - Les couvertures des séries sont chargées depuis le site qui les héberge : la plateforme officielle de la série quand elle en publie une (les serveurs d'images de Webtoon, swebtoon-phinf.pstatic.net), sinon, ou pour quelques séries dont nous préférons sa couverture, MangaUpdates (cdn.mangaupdates.com). Comme pour toute image sur le web, ce serveur reçoit l'adresse IP de ton téléphone et l'adresse de l'image. Une série sans couverture en montre une composée par l'app, qui ne charge rien. Si une couverture t'appartient, écris à contact@toonboxd.app : elle est retirée sous 48 heures.
-- « Lire sur … » ouvre un navigateur dans l'app, vers la plateforme officielle ; « Chercher le chapitre N » ouvre Safari, sur une recherche Google. Ce qui se passe sur ces pages relève de ces sites, pas de Toonboxd.
+- « Lire sur … » ouvre un navigateur dans l'app, vers la plateforme officielle ; « Chercher le chapitre N » ouvre Safari, ou sur Android le navigateur de ton téléphone, sur une recherche Google. Ce qui se passe sur ces pages relève de ces sites, pas de Toonboxd.
 
 ## Le suivi publicitaire
 
-Il n'y en a pas. L'app ne contient aucun outil d'attribution publicitaire, ne lit pas l'identifiant publicitaire de ton iPhone, et ne te demande donc jamais l'autorisation de suivi d'Apple. Ce n'est pas un réglage : ces outils sont absents de l'app.
+Il n'y en a pas. L'app ne contient aucun outil d'attribution publicitaire, ne lit pas l'identifiant publicitaire de ton téléphone, et ne te demande donc jamais, sur iPhone, l'autorisation de suivi d'Apple. Ce n'est pas un réglage : ces outils sont absents de l'app.
 
-Si un jour nous faisons de la publicité pour Toonboxd et voulons mesurer d'où viennent les installations, l'app te demandera l'autorisation d'Apple avant toute chose, et cette page changera.
+Si un jour nous faisons de la publicité pour Toonboxd et voulons mesurer d'où viennent les installations, l'app te demandera ton accord avant toute chose, sur iPhone par l'autorisation d'Apple, et cette page changera.
 
 ## Supprimer ton compte
 
@@ -149,9 +151,10 @@ Si un jour nous faisons de la publicité pour Toonboxd et voulons mesurer d'où 
 **Ce qui reste.**
 
 - Tes suggestions de titres, sans plus rien qui les relie à toi : elles servent le catalogue.
-- Ton abonnement, s'il existe. Il se gère dans les réglages Apple, et la suppression ne le résilie pas.
-- La liaison à ton identifiant Apple, côté Apple. Tu la retires toi-même : Réglages, ton nom, Se connecter avec Apple, puis Toonboxd. L'app te le rappelle au moment de la suppression, avec la page d'aide d'Apple.
-- Chez Expo, ce qu'il a reçu pour acheminer tes notifications. Nous ne savons pas encore ce qu'il en garde.
+- Sur iPhone, ton abonnement, s'il existe. Il se gère dans les réglages Apple, et la suppression ne le résilie pas.
+- Sur iPhone, la liaison à ton identifiant Apple, côté Apple. Tu la retires toi-même : Réglages, ton nom, Se connecter avec Apple, puis Toonboxd. L'app te le rappelle au moment de la suppression, avec la page d'aide d'Apple.
+- Sur iPhone, chez Expo, ce qu'il a reçu pour acheminer tes notifications. Nous ne savons pas encore ce qu'il en garde.
+- Sur Android, chez Google, les données techniques que la bibliothèque de paiement de Google Play et le service de notifications de Firebase envoient d'eux-mêmes. Nous ne savons pas ce qu'il en garde.
 
 **Ce que la suppression ne fait pas.** Elle n'efface pas ce qui a déjà été envoyé aux services d'analyse. PostHog et Firebase gardent les événements reçus, rangés sous ton identifiant. Pour les effacer :
 
@@ -159,7 +162,7 @@ Si un jour nous faisons de la publicité pour Toonboxd et voulons mesurer d'où 
 2. Envoie-le à contact@toonboxd.app en demandant l'effacement.
 3. Nous demandons l'effacement à PostHog et à Firebase dans le mois qui suit. Chaque service traite ensuite la demande à son rythme, que nous ne contrôlons pas.
 
-Sentry n'a rien qui te désigne, donc rien à effacer par personne. RevenueCat range ton abonnement sous l'identifiant de ton compte : son effacement se demande de la même façon, avec cet identifiant, une fois l'abonnement terminé ; l'abonnement lui-même reste chez Apple et se résilie dans tes réglages Apple.
+Sentry n'a rien qui te désigne, donc rien à effacer par personne. RevenueCat range ton abonnement, ou sur Android ton accès offert, sous l'identifiant de ton compte : son effacement se demande de la même façon, avec cet identifiant, une fois l'abonnement terminé ; sur iPhone, l'abonnement lui-même reste chez Apple et se résilie dans tes réglages Apple.
 
 ## Sur le site toonboxd.app
 
@@ -180,9 +183,9 @@ Le RGPD te donne des droits sur tes données. Voici ce que chacun veut dire ici.
 
 Pour exercer un droit : un mail à contact@toonboxd.app avec ton identifiant (Réglages, section Compte, « Ton identifiant »). Sans lui, nous ne pouvons pas te retrouver : un compte anonyme n'a rien d'autre. Nous répondons dans le mois.
 
-**Sur quelle base.** Le compte, la bibliothèque et l'abonnement sont nécessaires au service que tu utilises, et « Pour toi » en fait partie. Les classements de l'Explorer relèvent de notre intérêt légitime à montrer à tous les lecteurs ce qui se lit, sans jamais montrer qui. L'analyse d'usage et les rapports de plantage relèvent de notre intérêt légitime à comprendre et à réparer l'app ; tu peux t'opposer à l'analyse d'usage à tout moment, par l'interrupteur des Réglages. Les notifications reposent sur ton accord, donné à iOS et retiré dans les réglages iOS. Un signalement de liste se traite parce que la loi nous oblige à agir sur un contenu illicite qu'on nous signale.
+**Sur quelle base.** Le compte, la bibliothèque et l'abonnement sont nécessaires au service que tu utilises, et « Pour toi » en fait partie. Les classements de l'Explorer relèvent de notre intérêt légitime à montrer à tous les lecteurs ce qui se lit, sans jamais montrer qui. L'analyse d'usage et les rapports de plantage relèvent de notre intérêt légitime à comprendre et à réparer l'app ; tu peux t'opposer à l'analyse d'usage à tout moment, par l'interrupteur des Réglages. Les notifications reposent sur ton accord, donné à iOS et retiré dans les réglages iOS. Sur Android, ce que les deux composants de Google envoient d'eux-mêmes relève de notre intérêt légitime à faire fonctionner l'app avec les outils de Google Play qu'elle embarque ; aucun réglage de l'app ne les coupe, et tu ne peux t'y opposer qu'en la désinstallant. Un signalement de liste se traite parce que la loi nous oblige à agir sur un contenu illicite qu'on nous signale.
 
-**Hors de l'Union européenne.** Trois services hébergent des données hors de l'Union : Google (Firebase Analytics), possiblement aux États-Unis, sous ses conditions de traitement des données (des clauses contractuelles types) et le Data Privacy Framework ; RevenueCat, chez AWS aux États-Unis, sous des clauses contractuelles types, que son contrat de traitement des données porte ; Expo, hors de l'Union, certifié au Data Privacy Framework UE-États-Unis. Ce qu'Expo et Apple gardent des messages de notification n'est pas encore vérifié.
+**Hors de l'Union européenne.** Trois services hébergent des données hors de l'Union : Google (Firebase Analytics), possiblement aux États-Unis, sous ses conditions de traitement des données (des clauses contractuelles types) et le Data Privacy Framework ; RevenueCat, chez AWS aux États-Unis, sous des clauses contractuelles types, que son contrat de traitement des données porte ; Expo, hors de l'Union, certifié au Data Privacy Framework UE-États-Unis. Ce qu'Expo et Apple gardent des messages de notification n'est pas encore vérifié, ni, sur Android, où Google héberge ce que ses deux composants reçoivent.
 
 ## Si tu vis hors de France
 
@@ -199,6 +202,7 @@ Toonboxd est disponible dans la plupart des pays, en français et en anglais ; c
 
 La date en tête change, et la liste ci-dessous dit ce qui a changé. L'historique complet de cette page est public, et chaque version y reste lisible : depuis le 16 octobre 2026 dans le dépôt du site, qui l'héberge, [toonboxd-web](https://github.com/Tomikz/toonboxd-web), et avant cette date dans l'ancien dépôt, [toonboxd-legal](https://github.com/Tomikz/toonboxd-legal).
 
+- 4 décembre 2026 : Toonboxd existe aussi sur Android, et cette page dit ce qui y change. Pas de liaison à un compte, pas de notification, pas d'achat, pas de partage de ta carte. Google y reçoit des données techniques par deux de ses composants, que « Statistiques d'usage » ne coupe pas, et Firebase Analytics peut y lire l'identifiant Android de l'appareil. La sauvegarde de ton téléphone vers ton compte Google peut garder une copie de ce que l'app y range. Rien ne change sur iPhone.
 - 16 novembre 2026 : la galerie des titres gagne cinq rangs, débloqués par des jours de lecture d'affilée, et le titre OG, donné aux comptes créés avant la version 1.1. Ton historique de lecture sert maintenant à compter cette série, que l'app te montre ; il reste privé. Un rang ou le titre OG que tu choisis de porter se voit sur tes listes partagées, et dit ce qu'il demande : des jours de lecture d'affilée, ou l'ancienneté de ton compte. Quand l'offre d'abonnement ne se charge pas, l'app envoie à PostHog l'étape qui a échoué, le code d'erreur et le numéro de l'essai ; Firebase Analytics ne le reçoit pas, et rien ne part si « Statistiques d'usage » est désactivé.
 - 16 novembre 2026 : Toonboxd sort dans la plupart des pays, en français et en anglais. La section « Si tu vis hors de France » ne dit plus que l'app s'adresse à des lecteurs en France et dans des pays anglophones : elle nomme les pays dont nous avons relevé ce que la loi ajoute.
 - 16 novembre 2026 : l'onglet Explorer classe les séries les plus ajoutées et les mieux notées à partir des ajouts et des notes de tous les lecteurs, comptés ensemble, jamais montrés avec un nom ; nous gardons pour cela la date à laquelle une note est posée ou changée. « Pour toi » et l'ordre des cartes « Par genre » sont calculés à partir de ta bibliothèque et de tes notes, dans notre base, et ne sont montrés qu'à toi. L'analyse d'usage reçoit l'onglet et la série ouverts dans l'Explorer, et le tri et les filtres de Reprendre et d'une liste, jamais le genre choisi. « Statistiques d'usage » est devenu un interrupteur, et « Supprimer mon compte » est tout en bas des Réglages.
@@ -234,4 +238,4 @@ La date en tête change, et la liste ci-dessous dit ce qui a changé. L'historiq
 
 ## Ce que cette page ne couvre pas
 
-Les conditions de l'abonnement Pro, qui relèvent du contrat de licence standard d'Apple.
+Les conditions de l'abonnement Pro, vendu sur iPhone seulement, qui relèvent du contrat de licence standard d'Apple.
