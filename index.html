@@ -53,13 +53,9 @@
   ici : le catalogue vivant, comme l'écran d'accueil de l'onboarding. Aucun
   cookie, aucune mesure d'audience : la règle de l/, pour la même raison.
 
-  CE QU'ELLE ÉCRIT, ET RIEN D'AUTRE : l'email qu'un visiteur donne dans la
-  fenêtre « Sois prévenu sur Android » (jusqu'au 18 novembre 2026, « Me
-  prévenir du lancement », avec le choix du téléphone ; depuis la sortie sur
-  l'App Store, Android seul), par la fonction inscrire_lancement
-  (bannière « les inscriptions au lancement » de toonboxd-schema.sql), avec la
-  même clé anon. La table est fermée en lecture au client : la page écrit, elle
-  ne relit jamais. Sans JavaScript, les boutons gardent leur lien mailto.
+  ELLE N'ÉCRIT RIEN. Jusqu'au 13 décembre 2026, une fenêtre recueillait
+  l'email de qui voulait être prévenu du lancement, puis de la sortie Android ;
+  l'app est dans les deux magasins, la fenêtre et son envoi sont retirés.
 
   LA CHARTE EST CELLE DE constants/Colors.tsx, RECOPIÉE ET NON IMPORTÉE, comme
   dans l/index.html : ce dossier se publie dans un autre dépôt. Le jour où elle
@@ -116,7 +112,6 @@
     --violet-tint: rgba(124, 92, 255, 0.12);
     --amber: #FFC24B;
     --green: #4FBF87;
-    --green-tint: rgba(79, 191, 135, 0.14);
     --pin: #D98A8A;
 
     /*
@@ -215,43 +210,31 @@
     }
   }
 
-  /* ---------- Boutons ---------- */
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    height: 56px; padding: 0 28px; border-radius: 999px;
-    font-weight: 800;
-    /*
-      19 px et non 17 : le blanc sur #7C5CFF mesure 4,35:1, sous les 4,5 du texte
-      courant et au-dessus des 3 du grand texte, qui commence à 18,66 px en gras.
-    */
-    font-size: 19px; letter-spacing: -0.01em;
-    text-decoration: none; white-space: nowrap; cursor: pointer; border: 0;
-    transition: transform 0.25s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease);
-  }
-  .btn:hover { transform: translateY(-1px); }
-  .btn:active { transform: scale(0.98); }
-  /* La surface violette du bouton principal (DECISIONS.md §5). */
-  .btn-primary { background: var(--violet); color: #FFFFFF; }
-  .btn-primary:hover { background: #8A6DFF; }
-  .btn-ghost {
-    height: 44px; padding: 0 18px; font-size: 15px; font-weight: 600;
-    color: var(--text); background: transparent; border: 1px solid var(--border-strong);
-  }
-  .btn-ghost:hover { border-color: rgba(255, 255, 255, 0.28); }
   /*
-    LE BADGE « TÉLÉCHARGER DANS L'APP STORE », l'image officielle d'Apple
-    (assets/img/app-store-fr.svg et app-store-en.svg, de son outil marketing),
-    jamais modifiée : ni recadrée, ni recolorée, ni animée. Ses règles : 40 px de
-    haut au moins, et un espace libre d'un quart de sa hauteur autour, que les
-    12 px d'écart des rangées et les marges tiennent.
+    LES BADGES DES DEUX MAGASINS, les images officielles, jamais modifiées : ni
+    recadrées, ni recolorées, ni animées. Apple : app-store-fr.svg et
+    app-store-en.svg, de son outil marketing. Google : google-play-fr.png et
+    google-play-en.png, servies par play.google.com/intl/…/badges.
+    Leurs règles : Apple veut 40 px de haut au moins, Google 28 et un badge au
+    moins aussi grand que celui d'Apple ; les deux, un espace libre d'un quart
+    de la hauteur, et un fond simple. `--h` est la hauteur VISIBLE des deux.
   */
-  .appstore { position: relative; z-index: 0; display: inline-flex; flex: none; border-radius: 9px; }
-  /* L'espace libre du badge d'Apple (un quart de sa hauteur, coins compris) : un fond uni un peu plus large, là où des couvertures ou la page qui défile passeraient derrière. */
-  .top .appstore::before, .final-card .appstore::before { content: ""; position: absolute; z-index: -1; inset: -18px; border-radius: 12px; background: var(--bg); pointer-events: none; }
-  .appstore img { display: block; height: 56px; width: auto; }
-  .android-lien { margin-top: 18px; color: var(--muted); font-size: 15px; }
-  .android-lien a { color: var(--text); font-weight: 600; text-underline-offset: 4px; }
-  .final-card .android-lien { text-align: center; }
+  .boutiques { --h: 56px; position: relative; z-index: 0; display: flex; flex-wrap: wrap; gap: 16px; }
+  @media (max-width: 479px) { .boutiques { --h: 46px; gap: 14px; } }
+  .appstore, .gplay { display: block; flex: none; height: var(--h); border-radius: 9px; }
+  .appstore img { display: block; height: 100%; width: auto; }
+  /*
+    L'image de Google porte une marge transparente, et pas la même d'une langue à
+    l'autre : le dessin occupe 646 x 190 px à (0, 30) en français, 563 x 168 à
+    (41, 41) en anglais, sur 646 x 250. Le lien a la taille du dessin, et l'image
+    entière le déborde de sa marge : rien n'est rogné ni déformé.
+  */
+  .gplay { position: relative; width: calc(var(--h) * 3.4); }
+  .gplay img { position: absolute; max-width: none; pointer-events: none; left: 0; top: calc(var(--h) * -0.1579); width: calc(var(--h) * 3.4); height: calc(var(--h) * 1.3158); }
+  .gplay:lang(en) { width: calc(var(--h) * 3.3512); }
+  .gplay:lang(en) img { left: calc(var(--h) * -0.244); top: calc(var(--h) * -0.244); width: calc(var(--h) * 3.8452); height: calc(var(--h) * 1.4881); }
+  /* L'espace libre, coins compris : un fond uni un peu plus large, là où des couvertures ou la page qui défile passeraient derrière. */
+  .top .boutiques::before, .final-card .boutiques::before { content: ""; position: absolute; z-index: -1; inset: -18px; border-radius: 12px; background: var(--bg); pointer-events: none; }
 
   /* ---------- En-tête ---------- */
   .top {
@@ -269,11 +252,12 @@
   .nav a:hover { color: var(--text); }
   .langue { margin-left: auto; color: var(--muted); font-size: 15px; font-weight: 600; text-decoration: none; transition: color 0.2s; }
   .langue:hover { color: var(--text); }
-  .top .appstore { margin-left: 0; }
-  .top .appstore img { height: 40px; }
-  .top .appstore::before { inset: -12px; border-radius: 8px; }
+  .top .boutiques { --h: 40px; flex: none; flex-wrap: nowrap; gap: 12px; }
+  .top .boutiques::before { inset: -12px; border-radius: 8px; }
   @media (min-width: 920px) { .nav { display: flex; } }
-  @media (max-width: 559px) { .top .appstore { display: none; } }
+  /* Avec les deux badges, l'en-tête se resserre un peu avant 1024 px. */
+  @media (min-width: 920px) and (max-width: 1023px) { .top-in { gap: 20px; } .nav { gap: 18px; margin-left: 4px; } }
+  @media (max-width: 639px) { .top .boutiques { display: none; } }
 
   /* ---------- Sections ---------- */
   .section { padding: 76px 0; }
@@ -306,7 +290,7 @@
   .kicker .icon { color: var(--violet); font-size: 20px; }
   .h1-main { display: block; font-weight: 800; letter-spacing: -0.045em; line-height: 0.98; font-size: clamp(48px, 7vw, 88px); max-width: 9.5ch; }
   .hero .lead { font-size: clamp(18px, 1.6vw, 20px); max-width: 36ch; margin-top: 24px; }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .hero-actions { margin-top: 36px; }
 
   .hero-visual { position: relative; height: 640px; }
   @media (min-width: 1000px) { .hero-visual { height: 700px; } }
@@ -722,7 +706,8 @@
   .final-card .h2 { margin: 0 auto; max-width: none; }
   .final-card .h2 span { display: block; }
   .final-card .lead { margin: 18px auto 0; }
-  .final-card .hero-actions { justify-content: center; }
+  .final-card .hero-actions { width: fit-content; margin-left: auto; margin-right: auto; }
+  @media (max-width: 479px) { .final-card .hero-actions { flex-direction: column; align-items: center; } }
   @media (max-width: 699px) { .final-card .wall-grid { grid-template-columns: repeat(4, 1fr); top: -10%; } }
 
   /* ---------- Pied ---------- */
@@ -737,62 +722,6 @@
   .foot-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
   .foot-small { margin-top: 32px; font-size: 13px; line-height: 1.6; }
 
-  /* ---------- La fenêtre d'inscription (Android) ---------- */
-  .modal {
-    width: min(440px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 0;
-    border-radius: 24px; background: var(--surface); color: var(--text);
-    box-shadow: 0 0 0 1px var(--border-strong), 0 40px 80px -20px rgba(0, 0, 0, 0.8);
-    /*
-      Jamais de défilement horizontal, le vertical seul sur un petit écran.
-      Relevé le 7 octobre 2026 sur le domaine réel : une barre horizontale de
-      15 px restait sous la fenêtre alors que rien ne débordait plus
-      (scrollWidth égal à clientWidth), et disparaissait au premier recalcul.
-      Une barre restée d'un débordement passager ; l'interdire est le remède
-      qui ne dépend pas d'en trouver la cause.
-    */
-    overflow-x: hidden; overflow-y: auto;
-  }
-  .modal::backdrop { background: rgba(8, 9, 12, 0.72); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-  .modal-form { position: relative; padding: 32px 28px 26px; }
-  .modal-close {
-    position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border: 0; border-radius: 999px;
-    display: grid; place-items: center; background: var(--raised); color: var(--muted); font-size: 18px; cursor: pointer;
-  }
-  .modal-icone { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 0 0 1px var(--border-strong); }
-  .modal-titre { margin-top: 18px; font-weight: 800; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em; }
-  .modal-texte { margin-top: 8px; color: var(--muted); font-size: 16px; }
-  .modal-label { display: block; margin: 22px 0 8px; font-size: 14px; font-weight: 600; }
-  .modal-champ {
-    width: 100%; height: 52px; padding: 0 16px; border: 1px solid var(--border-strong); border-radius: 14px;
-    background: var(--bg); color: var(--text); font: inherit; font-size: 17px;
-  }
-  .modal-champ::placeholder { color: var(--muted); opacity: 0.7; }
-  .modal-champ:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.28); }
-  /* Le rouge d'erreur de l'app (constants/Colors.tsx, status.error), hors charte comme là-bas. */
-  .modal-champ[aria-invalid="true"] { border-color: #FF6B6B; }
-  .modal-erreur { margin-top: 8px; color: #FF6B6B; font-size: 14px; }
-  /*
-    Les deux onglets du téléphone : des boutons radio, donc un seul choix, le
-    clavier et VoiceOver par nature. Le choix porte l'état sélectionné de la
-    charte, une teinte violette à 12 % et un filet, jamais un aplat : la seule
-    surface violette de la fenêtre reste « Me prévenir ». Aucun choix par
-    défaut, pour que la réponse soit celle de la personne.
-  */
-  .modal-envoyer { width: 100%; margin-top: 16px; }
-  .modal-envoyer[disabled] { opacity: 0.6; cursor: progress; }
-  .modal-aide { margin-top: 16px; color: var(--muted); font-size: 13px; line-height: 1.5; }
-  .modal-aide a { color: var(--text); }
-  /* Le vert de la charte : une confirmation au sens strict, la ligne existe en base quand la fenêtre l'affiche. */
-  .modal-ok { width: 48px; height: 48px; border-radius: 999px; display: grid; place-items: center; background: var(--green-tint); color: var(--green); font-size: 24px; }
-  .modal-fin { margin-top: 22px; }
-  /*
-    Le champ piège, retiré de la vue sans décalage : un `left` à -10000 faisait
-    déborder la fenêtre, qui défilait, et posait une barre horizontale sous elle.
-  */
-  .piege { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  @media (prefers-reduced-motion: no-preference) { .modal[open] { animation: monte 0.35s var(--ease); } }
-  @keyframes monte { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
-
   /* ---------- Apparitions au défilement ---------- */
   .js [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); transition-delay: calc(var(--d, 0) * 90ms); }
   .js [data-reveal].in { opacity: 1; transform: none; }
@@ -801,7 +730,7 @@
     html { scroll-behavior: auto; }
     .js [data-reveal] { opacity: 1; transform: none; transition: none; }
     .js .hero .notif, .rc-num.bump { animation: none; }
-    .btn, .step, .qa summary .icon, .cov img { transition: none; }
+    .step, .qa summary .icon, .cov img { transition: none; }
   }
 </style>
 
@@ -830,13 +759,13 @@
       "@id": "https://toonboxd.app/#app",
       "name": "Toonboxd",
       "alternateName": ["Toonboxd, manhwa tracker", "Toonboxd, webtoon tracker"],
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "BookApplication",
       "inLanguage": ["fr", "en"],
       "url": "https://toonboxd.app/",
       "description": "Manhwa tracker et webtoon tracker sur iPhone, en français : progression chapitre par chapitre, note de reprise, et une notification quand une série en pause reprend.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-      "downloadUrl": "https://apps.apple.com/app/id6799145669",
+      "downloadUrl": ["https://apps.apple.com/app/id6799145669", "https://play.google.com/store/apps/details?id=com.toonboxd.app"],
       "publisher": { "@id": "https://toonboxd.app/#organisation" }
     },
     {
@@ -852,8 +781,8 @@
         { "@type": "Question", "name": "Peut-on lire des chapitres dans l’app ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Toonboxd n’héberge aucun chapitre. Le bouton « Lire sur… » de chaque fiche ouvre la plateforme officielle où lire la série." } },
         { "@type": "Question", "name": "Faut-il créer un compte ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. L’app crée un compte anonyme, sans email ni mot de passe. Tu peux le lier à ton identifiant Apple pour retrouver ta bibliothèque sur un autre iPhone, et le supprimer entièrement depuis les réglages." } },
         { "@type": "Question", "name": "Les mangas japonais sont-ils au catalogue ?", "acceptedAnswer": { "@type": "Answer", "text": "Non, et c’est voulu : Toonboxd suit les manhwas, les manhuas et les webtoons. Si une série de ce genre manque, tu peux la suggérer depuis la recherche, gratuitement." } },
-        { "@type": "Question", "name": "Toonboxd existe-t-il sur Android ?", "acceptedAnswer": { "@type": "Answer", "text": "Pas encore pour tout le monde : sur Android, Toonboxd arrive en bêta fermée sur Google Play, pas encore publique. Laisse ton email sur toonboxd.app : on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android." } },
-        { "@type": "Question", "name": "Où télécharger Toonboxd ?", "acceptedAnswer": { "@type": "Answer", "text": "Sur l’App Store, où Toonboxd est disponible depuis le 18 novembre 2026, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play, pas encore publique : laisse ton email sur toonboxd.app, on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre." } }
+        { "@type": "Question", "name": "Toonboxd existe-t-il sur Android ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Toonboxd est disponible sur Google Play depuis le 12 décembre 2026, et sur l’App Store depuis le 18 novembre 2026, dans la plupart des pays." } },
+        { "@type": "Question", "name": "Où télécharger Toonboxd ?", "acceptedAnswer": { "@type": "Answer", "text": "Sur l’App Store depuis le 18 novembre 2026, et sur Google Play depuis le 12 décembre 2026, dans la plupart des pays." } }
       ]
     }
   ]
@@ -886,7 +815,6 @@
   <symbol id="i-link" viewBox="0 0 256 256"><path d="M165.66,90.34a8,8,0,0,1,0,11.32l-64,64a8,8,0,0,1-11.32-11.32l64-64A8,8,0,0,1,165.66,90.34ZM215.6,40.4a56,56,0,0,0-79.2,0L106.34,70.45a8,8,0,0,0,11.32,11.32l30.06-30a40,40,0,0,1,56.57,56.56l-30.07,30.06a8,8,0,0,0,11.31,11.32L215.6,119.6a56,56,0,0,0,0-79.2ZM138.34,174.22l-30.06,30.06a40,40,0,1,1-56.56-56.57l30.05-30.05a8,8,0,0,0-11.32-11.32L40.4,136.4a56,56,0,0,0,79.2,79.2l30.06-30.07a8,8,0,0,0-11.32-11.31Z"/></symbol>
   <symbol id="i-lists" viewBox="0 0 256 256"><path d="M32,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H40A8,8,0,0,1,32,64Zm8,72h64a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16Zm80,48H40a8,8,0,0,0,0,16h80a8,8,0,0,0,0-16Zm128-40c0,36.52-50.28,62.08-52.42,63.16a8,8,0,0,1-7.16,0C186.28,206.08,136,180.52,136,144a32,32,0,0,1,56-21.14A32,32,0,0,1,248,144Zm-16,0a16,16,0,0,0-32,0,8,8,0,0,1-16,0,16,16,0,0,0-32,0c0,20.18,26.21,39.14,40,46.93C205.79,183.15,232,164.19,232,144Z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
-  <symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
   <symbol id="i-eye" viewBox="0 0 256 256"><path d="M247.31,124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57,61.26,162.88,48,128,48S61.43,61.26,36.34,86.35C17.51,105.18,9,124,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208s66.57-13.26,91.66-38.34c18.83-18.83,27.3-37.61,27.65-38.4A8,8,0,0,0,247.31,124.76ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.47,133.47,0,0,1,25,128,133.33,133.33,0,0,1,48.07,97.25C70.33,75.19,97.22,64,128,64s57.67,11.19,79.93,33.25A133.46,133.46,0,0,1,231.05,128C223.84,141.46,192.43,192,128,192Zm0-112a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Z"/></symbol>
   <symbol id="i-image" viewBox="0 0 256 256"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM48,48H208v77.38l-24.69-24.7a16,16,0,0,0-22.62,0L53.37,208H48ZM208,208H76l96-96,36,36v60ZM96,120A24,24,0,1,0,72,96,24,24,0,0,0,96,120Zm0-32a8,8,0,1,1-8,8A8,8,0,0,1,96,88Z"/></symbol>
   <symbol id="i-gear" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A112.1,112.1,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.62a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.08,8.08,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8.08,8.08,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></symbol>
@@ -909,7 +837,10 @@
       <a href="#faq">FAQ</a>
     </nav>
     <a class="langue" href="/en/" hreflang="en" lang="en">English</a>
-    <a class="appstore" href="https://apps.apple.com/app/id6799145669"><img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="127" height="40"></a>
+    <div class="boutiques">
+      <a class="appstore" href="https://apps.apple.com/app/id6799145669"><img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="127" height="40"></a>
+      <a class="gplay" href="https://play.google.com/store/apps/details?id=com.toonboxd.app"><img src="/assets/img/google-play-fr.png" alt="Disponible sur Google Play" width="646" height="250"></a>
+    </div>
   </div>
 </header>
 <p class="autre-langue" data-autre-langue="en" hidden><a href="/en/" hreflang="en" lang="en">Read in English<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
@@ -925,15 +856,15 @@
           <span class="h1-main">Ne perds plus jamais le fil.</span>
         </h1>
         <p class="lead">Avance chaque série d’un chapitre en un tap. Et quand un manhwa en pause reprend, Toonboxd te prévient.</p>
-        <div class="hero-actions">
+        <div class="hero-actions boutiques">
           <!--
-            LA 1.0 EST SUR L'APP STORE DEPUIS LE 18 NOVEMBRE 2026 : le badge
-            officiel d'Apple, vers la fiche. Android arrive en bêta fermée :
-            aucun lien de téléchargement, une inscription pour être prévenu.
+            LES DEUX MAGASINS : l'App Store depuis le 18 novembre 2026, Google
+            Play depuis le 12 décembre 2026. Le badge officiel de chacun, vers
+            sa fiche.
           -->
           <a class="appstore" href="https://apps.apple.com/app/id6799145669"><img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="177" height="56"></a>
+          <a class="gplay" href="https://play.google.com/store/apps/details?id=com.toonboxd.app"><img src="/assets/img/google-play-fr.png" alt="Disponible sur Google Play" width="646" height="250"></a>
         </div>
-        <p class="android-lien"><a href="mailto:contact@toonboxd.app?subject=Pr%C3%A9viens-moi%20de%20la%20sortie%20de%20Toonboxd%20sur%20Android" data-prevenir>Sur Android&nbsp;? Sois prévenu de la sortie</a></p>
       </div>
 
       <div class="hero-visual">
@@ -1414,11 +1345,11 @@
         </details>
         <details class="qa">
           <summary>Toonboxd existe-t-il sur Android&nbsp;?<svg class="icon" aria-hidden="true"><use href="#i-caret"/></svg></summary>
-          <p>Pas encore pour tout le monde&nbsp;: sur Android, Toonboxd arrive en bêta fermée sur Google Play, pas encore publique. <a href="mailto:contact@toonboxd.app?subject=Pr%C3%A9viens-moi%20de%20la%20sortie%20de%20Toonboxd%20sur%20Android" data-prevenir>Laisse ton email</a>&nbsp;: on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android.</p>
+          <p>Oui. Toonboxd est disponible <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">sur Google Play</a> depuis le 12 décembre 2026, et <a href="https://apps.apple.com/app/id6799145669">sur l’App Store</a> depuis le 18 novembre 2026, dans la plupart des pays.</p>
         </details>
         <details class="qa">
           <summary>Où télécharger Toonboxd&nbsp;?<svg class="icon" aria-hidden="true"><use href="#i-caret"/></svg></summary>
-          <p><a href="https://apps.apple.com/app/id6799145669">Sur l’App Store</a>, où Toonboxd est disponible depuis le 18 novembre 2026, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play, pas encore publique&nbsp;: <a href="mailto:contact@toonboxd.app?subject=Pr%C3%A9viens-moi%20de%20la%20sortie%20de%20Toonboxd%20sur%20Android" data-prevenir>laisse ton email</a>, on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre.</p>
+          <p><a href="https://apps.apple.com/app/id6799145669">Sur l’App Store</a> depuis le 18 novembre 2026, et <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">sur Google Play</a> depuis le 12 décembre 2026, dans la plupart des pays.</p>
         </details>
       </div>
     </div>
@@ -1435,9 +1366,10 @@
         <div class="wall-veil" aria-hidden="true"></div>
         <div class="final-in">
           <h2 class="h2" id="t-final"><span>Tous tes manhwas et webtoons.</span> <span>Un seul endroit.</span></h2>
-          <p class="lead">Toonboxd est disponible sur l’App Store, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play.</p>
-          <div class="hero-actions">
+          <p class="lead">Toonboxd est disponible sur l’App Store et sur Google Play, dans la plupart des pays.</p>
+          <div class="hero-actions boutiques">
             <a class="appstore" href="https://apps.apple.com/app/id6799145669"><img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="177" height="56"></a>
+            <a class="gplay" href="https://play.google.com/store/apps/details?id=com.toonboxd.app"><img src="/assets/img/google-play-fr.png" alt="Disponible sur Google Play" width="646" height="250"></a>
           </div>
         </div>
       </div>
@@ -1461,32 +1393,6 @@
     <p class="foot-small">Données des séries&nbsp;: MangaUpdates. Couvertures&nbsp;: la plateforme officielle de chaque série ou MangaUpdates&nbsp;; elles restent la propriété de leurs auteurs, studios et éditeurs. Toonboxd n’héberge aucun chapitre et renvoie toujours vers les sources officielles.</p>
   </div>
 </footer>
-
-<dialog class="modal" id="prevenir" aria-labelledby="prevenir-titre">
-  <form class="modal-form" id="prevenir-form" novalidate>
-    <button class="modal-close" type="button" data-fermer aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
-
-    <div data-etat="saisie">
-      <img class="modal-icone" src="/assets/img/icone-96.png" alt="" width="48" height="48">
-      <h2 class="modal-titre" id="prevenir-titre">Sois prévenu sur Android</h2>
-      <p class="modal-texte">Sur Android, Toonboxd arrive en bêta fermée sur Google Play. Laisse ton email&nbsp;: on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre.</p>
-      <label class="modal-label" for="prevenir-email">Ton email</label>
-      <input class="modal-champ" id="prevenir-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required placeholder="toi@exemple.fr" aria-describedby="prevenir-erreur prevenir-aide">
-      <p class="modal-erreur" id="prevenir-erreur" role="alert" hidden></p>
-      <!-- Un champ piège : invisible pour une personne, rempli par les robots les plus simples. -->
-      <div class="piege" aria-hidden="true"><label for="prevenir-site">Laisse ce champ vide</label><input id="prevenir-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
-      <button class="btn btn-primary modal-envoyer" type="submit">Me prévenir</button>
-      <p class="modal-aide" id="prevenir-aide">Ton email et ton téléphone sont stockés à Paris et ne servent qu’à ces deux messages&nbsp;: la bêta, puis l’arrivée de Toonboxd sur Android. Ils sont effacés une fois le second parti, au plus tard 12 mois après ton inscription. Pour les retirer avant, écris à <a href="mailto:contact@toonboxd.app">contact@toonboxd.app</a>. <a href="/confidentialite/">Confidentialité</a></p>
-    </div>
-
-    <div data-etat="fait" hidden>
-      <span class="modal-ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
-      <h2 class="modal-titre">C’est noté.</h2>
-      <p class="modal-texte" id="prevenir-merci">On t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android.</p>
-      <button class="btn btn-ghost modal-fin" type="button" data-fermer>Fermer</button>
-    </div>
-  </form>
-</dialog>
 
 <script>
 /*
@@ -1723,91 +1629,6 @@
       nombre.classList.add('bump');
     });
   });
-
-  /*
-    LA FENÊTRE « SOIS PRÉVENU SUR ANDROID » (« Me prévenir du lancement »
-    jusqu'au 18 novembre 2026). Depuis la sortie sur l'App Store, elle ne sert
-    plus qu'Android : chaque inscription part avec le téléphone `android`, la
-    même fonction, la même table, les deux mêmes messages (la bêta, puis la
-    sortie), ce que la politique publiée décrit déjà.
-
-    Elle écrit par inscrire_lancement, jamais dans la table : le client n'y a
-    aucun privilège, lecture comprise. L'adresse est normalisée ici comme en
-    base (espaces retirés, minuscules), et contrôlée ici par la même forme que
-    le `check` de la table, pour dire l'erreur avant l'aller-retour ; la base
-    reste la garde de dernier recours. UNE ADRESSE DÉJÀ INSCRITE RÉPOND COMME
-    UNE NOUVELLE, et c'est voulu : répondre autrement dirait à n'importe qui
-    si une adresse donnée est inscrite.
-
-    Sans `showModal` (un navigateur ancien) ou sans JavaScript, rien n'est
-    intercepté : les boutons gardent leur lien mailto, qui marche aussi.
-  */
-  var fenetre = document.getElementById('prevenir');
-  if (fenetre && typeof fenetre.showModal === 'function') {
-    var formulaire = document.getElementById('prevenir-form');
-    var champ = document.getElementById('prevenir-email');
-    var erreur = document.getElementById('prevenir-erreur');
-    var envoyer = formulaire.querySelector('.modal-envoyer');
-    var saisie = formulaire.querySelector('[data-etat="saisie"]');
-    var fait = formulaire.querySelector('[data-etat="fait"]');
-    var FORME = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-    var ECHEC = 'L’inscription n’a pas abouti. Réessaie, ou écris à contact@toonboxd.app.';
-
-    var dire = function (message) {
-      erreur.textContent = message;
-      erreur.hidden = !message;
-      champ.setAttribute('aria-invalid', message ? 'true' : 'false');
-    };
-    var confirmer = function () {
-      formulaire.reset();
-      saisie.hidden = true;
-      fait.hidden = false;
-      fait.querySelector('[data-fermer]').focus();
-    };
-
-    document.querySelectorAll('[data-prevenir]').forEach(function (lien) {
-      lien.addEventListener('click', function (e) {
-        e.preventDefault();
-        saisie.hidden = false;
-        fait.hidden = true;
-        envoyer.disabled = false;
-        dire('');
-        fenetre.showModal();
-        champ.focus();
-      });
-    });
-    fenetre.querySelectorAll('[data-fermer]').forEach(function (bouton) {
-      bouton.addEventListener('click', function () { fenetre.close(); });
-    });
-    // Un clic sur le fond, hors du formulaire, ferme aussi ; Échap ferme par nature.
-    fenetre.addEventListener('click', function (e) { if (e.target === fenetre) fenetre.close(); });
-
-    formulaire.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var adresse = champ.value.trim().toLowerCase();
-      if (adresse.length < 6 || adresse.length > 254 || !FORME.test(adresse)) {
-        dire('Cette adresse n’a pas l’air valide.');
-        champ.focus();
-        return;
-      }
-      if (formulaire.elements.site.value) { confirmer(); return; }
-
-      envoyer.disabled = true;
-      dire('');
-      fetch(URL_BASE + '/rest/v1/rpc/inscrire_lancement', {
-        method: 'POST',
-        headers: { 'apikey': CLE_ANON, 'Authorization': 'Bearer ' + CLE_ANON, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ adresse: adresse, plateforme: 'android' }),
-      }).then(function (r) {
-        if (r.ok) { confirmer(); return; }
-        envoyer.disabled = false;
-        dire(r.status === 400 ? 'Cette adresse n’a pas l’air valide.' : ECHEC);
-      }).catch(function () {
-        envoyer.disabled = false;
-        dire(ECHEC);
-      });
-    });
-  }
 })();
 </script>
 </body>

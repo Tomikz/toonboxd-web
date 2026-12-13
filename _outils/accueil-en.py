@@ -11,7 +11,7 @@ DECISIONS.md §5 (« L'anglais : le lexique et la forme ») du dépôt de l'app,
 toute chaîne qui recopie un écran vient de locales/en.json, comme la française
 vient de locales/fr.json. Les règles de la page sont celles du §2 point 10 de
 docs/PLAN-ANGLAIS.md : aucun montant (six devises), un lien vers l'autre langue,
-une invitation sans redirection, l'inscription inchangée.
+une invitation sans redirection.
 
 CHAQUE REMPLACEMENT DIT COMBIEN DE FOIS IL DOIT S'APPLIQUER, et le script
 s'arrête au premier écart : un texte français changé sans que sa traduction
@@ -35,9 +35,6 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 SOURCE = RACINE / "index.html"
 CIBLE = RACINE / "en" / "index.html"
-
-SUJET_FR = "Pr%C3%A9viens-moi%20de%20la%20sortie%20de%20Toonboxd%20sur%20Android"
-SUJET_EN = "Let%20me%20know%20when%20Toonboxd%20is%20out%20on%20Android"
 
 # (français tel qu'il est dans index.html, anglais, nombre d'occurrences)
 TABLE = [
@@ -86,10 +83,10 @@ TABLE = [
      '{ "@type": "Question", "name": "Do I need to create an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. The app creates an anonymous account, with no email or password. You can link it to your Apple Account to get your library back on another iPhone, and delete it entirely from Settings." } },', 1),
     ('{ "@type": "Question", "name": "Les mangas japonais sont-ils au catalogue ?", "acceptedAnswer": { "@type": "Answer", "text": "Non, et c’est voulu : Toonboxd suit les manhwas, les manhuas et les webtoons. Si une série de ce genre manque, tu peux la suggérer depuis la recherche, gratuitement." } },',
      '{ "@type": "Question", "name": "Does Toonboxd have Japanese manga?", "acceptedAnswer": { "@type": "Answer", "text": "No, and that’s on purpose: Toonboxd tracks manhwa, manhua and webtoons. No Japanese manga. If a series like these is missing, you can suggest it from Search, for free." } },', 1),
-    ('{ "@type": "Question", "name": "Toonboxd existe-t-il sur Android ?", "acceptedAnswer": { "@type": "Answer", "text": "Pas encore pour tout le monde : sur Android, Toonboxd arrive en bêta fermée sur Google Play, pas encore publique. Laisse ton email sur toonboxd.app : on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android." } },',
-     '{ "@type": "Question", "name": "Is Toonboxd on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Not for everyone yet: on Android, Toonboxd is coming to closed beta on Google Play, not public yet. Leave your email on toonboxd.app: we’ll write to you for the beta, then on the day Toonboxd arrives on Android." } },', 1),
-    ('{ "@type": "Question", "name": "Où télécharger Toonboxd ?", "acceptedAnswer": { "@type": "Answer", "text": "Sur l’App Store, où Toonboxd est disponible depuis le 18 novembre 2026, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play, pas encore publique : laisse ton email sur toonboxd.app, on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre." } }',
-     '{ "@type": "Question", "name": "Where can I download Toonboxd?", "acceptedAnswer": { "@type": "Answer", "text": "On the App Store, where Toonboxd has been available since November 18, 2026, in most countries. On Android, it’s coming to closed beta on Google Play, not public yet: leave your email on toonboxd.app, and we’ll write to you for the beta, then on the day Toonboxd arrives on Android. Nothing else." } }', 1),
+    ('{ "@type": "Question", "name": "Toonboxd existe-t-il sur Android ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Toonboxd est disponible sur Google Play depuis le 12 décembre 2026, et sur l’App Store depuis le 18 novembre 2026, dans la plupart des pays." } },',
+     '{ "@type": "Question", "name": "Is Toonboxd on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Toonboxd has been available on Google Play since December 12, 2026, and on the App Store since November 18, 2026, in most countries." } },', 1),
+    ('{ "@type": "Question", "name": "Où télécharger Toonboxd ?", "acceptedAnswer": { "@type": "Answer", "text": "Sur l’App Store depuis le 18 novembre 2026, et sur Google Play depuis le 12 décembre 2026, dans la plupart des pays." } }',
+     '{ "@type": "Question", "name": "Where can I download Toonboxd?", "acceptedAnswer": { "@type": "Answer", "text": "On the App Store since November 18, 2026, and on Google Play since December 12, 2026, in most countries." } }', 1),
 
     # ---------- L'en-tête et l'autre langue ----------
     ('<a class="skip" href="#contenu">Aller au contenu</a>', '<a class="skip" href="#contenu">Skip to content</a>', 1),
@@ -99,12 +96,11 @@ TABLE = [
     ('<a class="langue" href="/en/" hreflang="en" lang="en">English</a>', '<a class="langue" href="/" hreflang="fr" lang="fr">Français</a>', 1),
     ('<p class="autre-langue" data-autre-langue="en" hidden><a href="/en/" hreflang="en" lang="en">Read in English<svg',
      '<p class="autre-langue" data-autre-langue="fr" hidden><a href="/" hreflang="fr" lang="fr">Lire en français<svg', 1),
-    (SUJET_FR, SUJET_EN, 3),
-    # Depuis la sortie sur l'App Store (18 novembre 2026) : le badge officiel d'Apple dans la langue de la page,
-    # jamais modifié, et le lien d'inscription pour Android.
+    # Les badges officiels des deux magasins, dans la langue de la page, jamais modifiés :
+    # l'App Store depuis le 18 novembre 2026, Google Play depuis le 12 décembre 2026.
     ('<img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="127" height="40">', '<img src="/assets/img/app-store-en.svg" alt="Download on the App Store" width="120" height="40">', 1),
     ('<img src="/assets/img/app-store-fr.svg" alt="Télécharger dans l’App Store" width="177" height="56">', '<img src="/assets/img/app-store-en.svg" alt="Download on the App Store" width="168" height="56">', 2),
-    ('data-prevenir>Sur Android&nbsp;? Sois prévenu de la sortie</a>', 'data-prevenir>On Android? Hear about the release</a>', 1),
+    ('<img src="/assets/img/google-play-fr.png" alt="Disponible sur Google Play"', '<img src="/assets/img/google-play-en.png" alt="Get it on Google Play"', 3),
 
     # ---------- L'accroche ----------
     ('</svg>Manhwa tracker et webtoon tracker</span>', '</svg>Manhwa tracker and webtoon tracker</span>', 1),
@@ -303,17 +299,17 @@ TABLE = [
     ('<p>Non, et c’est voulu&nbsp;: Toonboxd suit les manhwas, les manhuas et les webtoons. Si une série de ce genre manque, tu peux la suggérer depuis la recherche, gratuitement.</p>',
      '<p>No, and that’s on purpose: Toonboxd tracks manhwa, manhua and webtoons. No Japanese manga. If a series like these is missing, you can suggest it from Search, for free.</p>', 1),
     ('<summary>Toonboxd existe-t-il sur Android&nbsp;?<svg', '<summary>Is Toonboxd on Android?<svg', 1),
-    ('<p>Pas encore pour tout le monde&nbsp;: sur Android, Toonboxd arrive en bêta fermée sur Google Play, pas encore publique. <a href="mailto:contact@toonboxd.app?subject=' + SUJET_EN + '" data-prevenir>Laisse ton email</a>&nbsp;: on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android.</p>',
-     '<p>Not for everyone yet: on Android, Toonboxd is coming to closed beta on Google Play, not public yet. <a href="mailto:contact@toonboxd.app?subject=' + SUJET_EN + '" data-prevenir>Leave your email</a>: we’ll write to you for the beta, then on the day Toonboxd arrives on Android.</p>', 1),
+    ('<p>Oui. Toonboxd est disponible <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">sur Google Play</a> depuis le 12 décembre 2026, et <a href="https://apps.apple.com/app/id6799145669">sur l’App Store</a> depuis le 18 novembre 2026, dans la plupart des pays.</p>',
+     '<p>Yes. Toonboxd has been available <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">on Google Play</a> since December 12, 2026, and <a href="https://apps.apple.com/app/id6799145669">on the App Store</a> since November 18, 2026, in most countries.</p>', 1),
     ('<summary>Où télécharger Toonboxd&nbsp;?<svg', '<summary>Where can I download Toonboxd?<svg', 1),
-    ('<p><a href="https://apps.apple.com/app/id6799145669">Sur l’App Store</a>, où Toonboxd est disponible depuis le 18 novembre 2026, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play, pas encore publique&nbsp;: <a href="mailto:contact@toonboxd.app?subject=' + SUJET_EN + '" data-prevenir>laisse ton email</a>, on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre.</p>',
-     '<p><a href="https://apps.apple.com/app/id6799145669">On the App Store</a>, where Toonboxd has been available since November 18, 2026, in most countries. On Android, it’s coming to closed beta on Google Play, not public yet: <a href="mailto:contact@toonboxd.app?subject=' + SUJET_EN + '" data-prevenir>leave your email</a>, and we’ll write to you for the beta, then on the day Toonboxd arrives on Android. Nothing else.</p>', 1),
+    ('<p><a href="https://apps.apple.com/app/id6799145669">Sur l’App Store</a> depuis le 18 novembre 2026, et <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">sur Google Play</a> depuis le 12 décembre 2026, dans la plupart des pays.</p>',
+     '<p><a href="https://apps.apple.com/app/id6799145669">On the App Store</a> since November 18, 2026, and <a href="https://play.google.com/store/apps/details?id=com.toonboxd.app">on Google Play</a> since December 12, 2026, in most countries.</p>', 1),
 
     # ---------- L'appel final et le pied ----------
     ('<h2 class="h2" id="t-final"><span>Tous tes manhwas et webtoons.</span> <span>Un seul endroit.</span></h2>',
      '<h2 class="h2" id="t-final"><span>All your manhwa and webtoons.</span> <span>One place.</span></h2>', 1),
-    ('<p class="lead">Toonboxd est disponible sur l’App Store, dans la plupart des pays. Sur Android, il arrive en bêta fermée sur Google Play.</p>',
-     '<p class="lead">Toonboxd is available on the App Store in most countries. On Android, it’s coming to closed beta on Google Play.</p>', 1),
+    ('<p class="lead">Toonboxd est disponible sur l’App Store et sur Google Play, dans la plupart des pays.</p>',
+     '<p class="lead">Toonboxd is available on the App Store and Google Play in most countries.</p>', 1),
     ('<a class="brand" href="/"><img', '<a class="brand" href="/en/"><img', 1),
     ('<p class="foot-tag">Le manhwa tracker et webtoon tracker en français, sur iPhone.</p>', '<p class="foot-tag">The manhwa tracker and webtoon tracker for iPhone.</p>', 1),
     ('<nav class="foot-links" aria-label="Liens utiles">\n        <a href="/confidentialite/">Confidentialité</a>\n        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>',
@@ -322,25 +318,6 @@ TABLE = [
     # de docs/PLAN-B-CATALOGUE.md, dépôt de l'app.
     ('<p class="foot-small">Données des séries&nbsp;: MangaUpdates. Couvertures&nbsp;: la plateforme officielle de chaque série ou MangaUpdates&nbsp;; elles restent la propriété de leurs auteurs, studios et éditeurs. Toonboxd n’héberge aucun chapitre et renvoie toujours vers les sources officielles.</p>',
      '<p class="foot-small">Series data: MangaUpdates. Covers: each series’ official platform or MangaUpdates; they remain the property of their authors, studios and publishers. Toonboxd hosts no chapters and always points to official sources.</p>', 1),
-
-    # ---------- La fenêtre d'inscription : les mêmes champs, la même fonction ----------
-    ('data-fermer aria-label="Fermer">', 'data-fermer aria-label="Close">', 1),
-    ('<h2 class="modal-titre" id="prevenir-titre">Sois prévenu sur Android</h2>', '<h2 class="modal-titre" id="prevenir-titre">Hear about the Android release</h2>', 1),
-    ('<p class="modal-texte">Sur Android, Toonboxd arrive en bêta fermée sur Google Play. Laisse ton email&nbsp;: on t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android. Rien d’autre.</p>',
-     '<p class="modal-texte">On Android, Toonboxd is coming to closed beta on Google Play. Leave your email: we’ll write to you for the beta, then on the day Toonboxd arrives on Android. Nothing else.</p>', 1),
-    ('<label class="modal-label" for="prevenir-email">Ton email</label>', '<label class="modal-label" for="prevenir-email">Your email</label>', 1),
-    ('placeholder="toi@exemple.fr"', 'placeholder="you@example.com"', 1),
-    ('<label for="prevenir-site">Laisse ce champ vide</label>', '<label for="prevenir-site">Leave this field empty</label>', 1),
-    ('<button class="btn btn-primary modal-envoyer" type="submit">Me prévenir</button>', '<button class="btn btn-primary modal-envoyer" type="submit">Notify Me</button>', 1),
-    ('id="prevenir-aide">Ton email et ton téléphone sont stockés à Paris et ne servent qu’à ces deux messages&nbsp;: la bêta, puis l’arrivée de Toonboxd sur Android. Ils sont effacés une fois le second parti, au plus tard 12 mois après ton inscription. Pour les retirer avant, écris à <a href="mailto:contact@toonboxd.app">contact@toonboxd.app</a>. <a href="/confidentialite/">Confidentialité</a></p>',
-     'id="prevenir-aide">Your email and phone type are stored in Paris and used only for these two messages: the beta, then Toonboxd arriving on Android. They’re erased once the second one goes out, and at the latest 12 months after you sign up. To remove them sooner, write to <a href="mailto:contact@toonboxd.app">contact@toonboxd.app</a>. <a href="/privacy/">Privacy</a></p>', 1),
-    ('<h2 class="modal-titre">C’est noté.</h2>', '<h2 class="modal-titre">Got it.</h2>', 1),
-    ('id="prevenir-merci">On t’écrit pour la bêta, puis le jour où Toonboxd arrive sur Android.</p>',
-     'id="prevenir-merci">We’ll write to you for the beta, then on the day Toonboxd arrives on Android.</p>', 1),
-    ('<button class="btn btn-ghost modal-fin" type="button" data-fermer>Fermer</button>', '<button class="btn btn-ghost modal-fin" type="button" data-fermer>Close</button>', 1),
-    ("var ECHEC = 'L’inscription n’a pas abouti. Réessaie, ou écris à contact@toonboxd.app.';",
-     "var ECHEC = 'The sign-up didn’t go through. Try again, or write to contact@toonboxd.app.';", 1),
-    ("'Cette adresse n’a pas l’air valide.'", "'This email address doesn’t look right.'", 2),
 ]
 
 # Ce qui reste légitimement en français dans la page anglaise : le libellé et
