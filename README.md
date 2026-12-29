@@ -103,15 +103,20 @@ C'est le seul contrôle de ce fichier qui se joue **après** la publication, par
 **Il parcourt les fichiers, il ne les nomme pas**, et c'est la même leçon que ci-dessus d'un cran plus bas : une énumération oublie, un parcours non. La première version de ce contrôle ne regardait que `l/index.html`, et c'est précisément le fichier qui allait bien.
 
 ```bash
-# À la racine de ce dépôt, depuis le 16 octobre 2026
+# À la racine de ce dépôt ; depuis le 29 décembre 2026, chaque index.html aussi par l'adresse de son dossier
 for f in $(git ls-files); do
-  case "$f" in CNAME|_config.yml|_layouts/*|_outils/*|confidentialite/index.md|privacy/index.md) echo "$f : exempté"; continue;; esac
-  code=$(curl -s -o /tmp/s.tmp -w '%{http_code}' "https://toonboxd.app/$f")
-  if   [ "$code" != "200" ];        then echo "$f : HTTP $code"
-  elif git show "HEAD:$f" | cmp -s - /tmp/s.tmp; then echo "$f : ok"
-  else echo "$f : ECART"; fi
+  case "$f" in CNAME|_config.yml|_layouts/*|_outils/*|*/index.md) echo "$f : exempté"; continue;; esac
+  urls="$f"; case "$f" in index.html) urls="index.html /";; */index.html) urls="$f ${f%index.html}";; esac
+  for u in $urls; do u=${u#/}
+    code=$(curl -s -o /tmp/s.tmp -w '%{http_code}' "https://toonboxd.app/$u?v=$RANDOM")
+    if   [ "$code" != "200" ];        then echo "/$u : HTTP $code"
+    elif git show "HEAD:$f" | cmp -s - /tmp/s.tmp; then echo "/$u : ok"
+    else echo "/$u : ECART ($(wc -c < /tmp/s.tmp) octets)"; fi
+  done
 done
 ```
+
+**Pourquoi l'adresse du dossier, depuis le 29 décembre 2026.** La mise en ligne du 13 décembre 2026 à 22:20 UTC (le commit `c4afe34`, qui ne touchait que ce README) a laissé GitHub Pages servir **0 octet** pour `https://toonboxd.app/` et pour `/en/index.html`, avec un `200`, alors que `/index.html` et `/en/` étaient complets et que le dépôt portait la page entière. La boucle ne demandait que `/index.html` : elle rendait « ok » sur une page d'accueil vide pour ses visiteurs, et l'utilisateur l'a vu le 29 décembre 2026. **Le remède a été un commit vide** (`7d0178a`, poussé à 10:51:04 UTC, `/` servi plein à 10:51:54), qui force une nouvelle mise en ligne sans rien changer ; après lui, 33 adresses identiques au dépôt (témoin : un fichier vide est vu comme différent). Le paramètre `?v=` contourne le cache du CDN, qui garde une réponse dix minutes ; une dernière demande sans lui dit ce que reçoit un visiteur. **Ce contrôle se rejoue après CHAQUE push, README compris** : la page cassée l'a été par un commit qui ne la touchait pas.
 
 **Les exemptions sont nommées plutôt que silencieuses** : `CNAME` rend `404`, et c'est correct, GitHub Pages le **consomme** comme configuration du domaine au lieu de le servir ; depuis le 16 octobre 2026, `_config.yml` et `_layouts/politique.html` rendent `404` pour la même raison, Jekyll les consommant, et `_outils/` n'est pas publié ; la boucle les nomme comme exemptés au lieu de les taire. `en/index.html` et `og-en.png` sont dans la boucle comme les autres. Toute autre ligne qui n'est pas `ok` est un défaut. **Les deux politiques ne sont pas dans cette boucle**, leurs sources étant dans `legal/` et leur page servie du HTML rendu : elles se contrôlent par les phrases de `legal/README.md` sous leur témoin, et par l'absence de tout script et de toute ressource d'un autre domaine sur la page servie (`grep -c '<script'` à 0, sous le témoin de la page d'accueil, qui en a).
 
